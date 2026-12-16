@@ -37,7 +37,7 @@ export default function Track() {
           {!stopped && order.order_status !== 'DELIVERED' && (
             <p className="mt-3 rounded-xl bg-brand-50 p-3 text-center">Delivery OTP: <b className="text-2xl tracking-widest">{order.delivery_otp}</b></p>
           )}
-          {order.payment_status === 'REFUNDED' && <p className="mt-2 text-green-700">{money(order.bill.total)} refunded (simulated).</p>}
+          {order.payment_status === 'REFUNDED' && <p className="mt-2 text-green-700">{money(order.bill.total)} marked for refund.</p>}
         </div>
         <LiveMap points={points} route={order.route_drop} height={360} />
         {!stopped && (

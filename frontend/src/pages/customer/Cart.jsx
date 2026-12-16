@@ -69,7 +69,7 @@ export default function Cart() {
           <textarea className="input mt-3" rows="2" placeholder="House no, street, landmark" value={address} onChange={e => setAddress(e.target.value)} />
         </div>
         <div className="card">
-          <h2 className="mb-2 font-extrabold">Payment (simulated)</h2>
+          <h2 className="mb-2 font-extrabold">Payment method</h2>
           {[['UPI', 'UPI'], ['CARD', 'Card'], ['COD', 'Cash on delivery']].map(([value, label]) => (
             <label key={value} className="mr-4 text-sm"><input type="radio" name="pay" checked={method === value} onChange={() => setMethod(value)} /> {label}</label>
           ))}
