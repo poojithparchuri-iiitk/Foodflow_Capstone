@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260" fill="none" stroke="black" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- handi pot with steam -->
+  <path d="M38 72h84M44 72c-14 12-16 38 2 52 18 13 50 13 68 0 18-14 16-40 2-52M52 72c4-16 52-16 56 0M80 56v-6M58 98q22 10 44 0M50 138h60"/>
+  <path d="M66 40q-8-9 0-17t0-16M94 40q-8-9 0-17t0-16"/>
+  <!-- bowl of rice -->
+  <path d="M142 196h96c-4 24-24 36-48 36s-44-12-48-36zM152 196c8-32 68-34 76 0M170 184l7-3M192 176l7 3M206 188l7-2M182 192l6 1"/>
+  <!-- chicken leg, chilli and leaf -->
+  <path d="M192 52c14-18 40-10 38 10-2 18-24 22-34 12l-18 18c2 8-9 11-11 3-8 1-9-12 1-11l18-19c-2-5 0-9 6-13z"/>
+  <path d="M34 196c14 26 42 30 62 14-22 4-40-4-52-22zM44 188q2-12 14-14"/>
+  <path d="M130 130q22-24 44-6-20 26-44 6zM130 130l30-4"/>
+</svg>
