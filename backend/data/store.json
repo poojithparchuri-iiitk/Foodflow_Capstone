@@ -1,0 +1,7411 @@
+{
+  "users": [
+    {
+      "user_id": 1,
+      "full_name": "FoodFlow Administrator",
+      "email": "admin@foodflow.demo",
+      "phone": "",
+      "password_hash": "",
+      "role": "ADMIN",
+      "account_status": "ACTIVE",
+      "delivery_address": "",
+      "city": "",
+      "pincode": "",
+      "demo_account": true
+    },
+    {
+      "user_id": 2,
+      "full_name": "FoodFlow Demo Customer",
+      "email": "customer@foodflow.demo",
+      "phone": "",
+      "password_hash": "",
+      "role": "CUSTOMER",
+      "account_status": "ACTIVE",
+      "delivery_address": "Kurnool, Andhra Pradesh",
+      "city": "Kurnool",
+      "pincode": "518001",
+      "demo_account": true,
+      "location": {
+        "lat": 15.758188118847313,
+        "lng": 78.0402076224613
+      }
+    },
+    {
+      "user_id": 1001,
+      "full_name": "Spice Route Andhra Kitchen Owner",
+      "email": "restaurant1@foodflow.demo",
+      "phone": "",
+      "password_hash": "",
+      "role": "RESTAURANT",
+      "restaurant_id": 1,
+      "account_status": "ACTIVE",
+      "delivery_address": "",
+      "city": "",
+      "pincode": "",
+      "demo_account": true
+    },
+    {
+      "user_id": 1002,
+      "full_name": "The Burger District Owner",
+      "email": "restaurant2@foodflow.demo",
+      "phone": "",
+      "password_hash": "",
+      "role": "RESTAURANT",
+      "restaurant_id": 2,
+      "account_status": "ACTIVE",
+      "delivery_address": "",
+      "city": "",
+      "pincode": "",
+      "demo_account": true
+    },
+    {
+      "user_id": 1003,
+      "full_name": "Green Bowl Cafe Owner",
+      "email": "restaurant3@foodflow.demo",
+      "phone": "",
+      "password_hash": "",
+      "role": "RESTAURANT",
+      "restaurant_id": 3,
+      "account_status": "ACTIVE",
+      "delivery_address": "",
+      "city": "",
+      "pincode": "",
+      "demo_account": true
+    },
+    {
+      "user_id": 1004,
+      "full_name": "Urban Pizza Co. Owner",
+      "email": "restaurant4@foodflow.demo",
+      "phone": "",
+      "password_hash": "",
+      "role": "RESTAURANT",
+      "restaurant_id": 4,
+      "account_status": "ACTIVE",
+      "delivery_address": "",
+      "city": "",
+      "pincode": "",
+      "demo_account": true
+    },
+    {
+      "user_id": 1005,
+      "full_name": "Wok & Roll Owner",
+      "email": "restaurant5@foodflow.demo",
+      "phone": "",
+      "password_hash": "",
+      "role": "RESTAURANT",
+      "restaurant_id": 5,
+      "account_status": "ACTIVE",
+      "delivery_address": "",
+      "city": "",
+      "pincode": "",
+      "demo_account": true
+    },
+    {
+      "user_id": 1006,
+      "full_name": "Sweet Cravings Owner",
+      "email": "restaurant6@foodflow.demo",
+      "phone": "",
+      "password_hash": "",
+      "role": "RESTAURANT",
+      "restaurant_id": 6,
+      "account_status": "ACTIVE",
+      "delivery_address": "",
+      "city": "",
+      "pincode": "",
+      "demo_account": true
+    },
+    {
+      "user_id": 1007,
+      "full_name": "South Tiffin House Owner",
+      "email": "restaurant7@foodflow.demo",
+      "phone": "",
+      "password_hash": "",
+      "role": "RESTAURANT",
+      "restaurant_id": 7,
+      "account_status": "ACTIVE",
+      "delivery_address": "",
+      "city": "",
+      "pincode": "",
+      "demo_account": true
+    },
+    {
+      "user_id": 1008,
+      "full_name": "Royal North Indian Dhaba Owner",
+      "email": "restaurant8@foodflow.demo",
+      "phone": "",
+      "password_hash": "",
+      "role": "RESTAURANT",
+      "restaurant_id": 8,
+      "account_status": "ACTIVE",
+      "delivery_address": "",
+      "city": "",
+      "pincode": "",
+      "demo_account": true
+    },
+    {
+      "user_id": 1009,
+      "full_name": "Taco Fiesta Owner",
+      "email": "restaurant9@foodflow.demo",
+      "phone": "",
+      "password_hash": "",
+      "role": "RESTAURANT",
+      "restaurant_id": 9,
+      "account_status": "ACTIVE",
+      "delivery_address": "",
+      "city": "",
+      "pincode": "",
+      "demo_account": true
+    },
+    {
+      "user_id": 1010,
+      "full_name": "The Daily Brew Cafe Owner",
+      "email": "restaurant10@foodflow.demo",
+      "phone": "",
+      "password_hash": "",
+      "role": "RESTAURANT",
+      "restaurant_id": 10,
+      "account_status": "ACTIVE",
+      "delivery_address": "",
+      "city": "",
+      "pincode": "",
+      "demo_account": true
+    },
+    {
+      "user_id": 2001,
+      "full_name": "FoodFlow Delivery Partner",
+      "email": "delivery@foodflow.demo",
+      "phone": "",
+      "password_hash": "",
+      "role": "DELIVERY",
+      "account_status": "ACTIVE",
+      "delivery_address": "",
+      "city": "",
+      "pincode": "",
+      "demo_account": true,
+      "online": true
+    }
+  ],
+  "restaurants": [
+    {
+      "RESTAURANT_ID": 1,
+      "RESTAURANT_NAME": "Spice Route Andhra Kitchen",
+      "DESCRIPTION": "Authentic Andhra cooking with fragrant biryanis, homestyle meals and bold regional spices.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=1000&q=85",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.71,
+      "owner_user_id": 1001,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.836206,
+      "lng": 78.028451,
+      "rating_count": 21,
+      "CUISINE": "Andhra"
+    },
+    {
+      "RESTAURANT_ID": 2,
+      "RESTAURANT_NAME": "The Burger District",
+      "DESCRIPTION": "A casual burger kitchen serving stacked classics, crispy sides and satisfying vegetarian favourites.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=85",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.6,
+      "owner_user_id": 1002,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.812161,
+      "lng": 78.0387,
+      "CUISINE": "Burgers"
+    },
+    {
+      "RESTAURANT_ID": 3,
+      "RESTAURANT_NAME": "Green Bowl Cafe",
+      "DESCRIPTION": "Fresh, colourful bowls and balanced cafe plates made with vegetables, grains and bright dressings.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.5,
+      "owner_user_id": 1003,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.843973,
+      "lng": 78.049467,
+      "CUISINE": "Healthy"
+    },
+    {
+      "RESTAURANT_ID": 4,
+      "RESTAURANT_NAME": "Urban Pizza Co.",
+      "DESCRIPTION": "Hand-stretched pizzas with generous toppings, bubbling cheese and classic Italian-inspired flavours.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=85",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.8,
+      "owner_user_id": 1004,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.823916,
+      "lng": 78.013667,
+      "CUISINE": "Pizza"
+    },
+    {
+      "RESTAURANT_ID": 5,
+      "RESTAURANT_NAME": "Wok & Roll",
+      "DESCRIPTION": "Fast, flavour-packed Indo-Chinese favourites tossed fresh in the wok with sauces and vegetables.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1000&q=85",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.4,
+      "owner_user_id": 1005,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.823807,
+      "lng": 78.044051,
+      "CUISINE": "Chinese"
+    },
+    {
+      "RESTAURANT_ID": 6,
+      "RESTAURANT_NAME": "Sweet Cravings",
+      "DESCRIPTION": "A dessert stop for waffles, brownies, pancakes and chilled treats made for sweet moments.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhcOKR4xDaeWsSooGWF2oYdThR3BIVBpwLPhgmIaUD1Q&s=10",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.6,
+      "owner_user_id": 1006,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.839688,
+      "lng": 78.034182,
+      "CUISINE": "Desserts"
+    },
+    {
+      "RESTAURANT_ID": 7,
+      "RESTAURANT_NAME": "South Tiffin House",
+      "DESCRIPTION": "South Indian breakfast and tiffin classics prepared fresh with traditional chutneys and sambar.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=1000&q=85",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.5,
+      "owner_user_id": 1007,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.813899,
+      "lng": 78.029929,
+      "CUISINE": "South Indian"
+    },
+    {
+      "RESTAURANT_ID": 8,
+      "RESTAURANT_NAME": "Royal North Indian Dhaba",
+      "DESCRIPTION": "Comforting North Indian curries, tandoor favourites and breads with homestyle richness.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1000&q=85",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.6,
+      "owner_user_id": 1008,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.834966,
+      "lng": 78.056084,
+      "CUISINE": "North Indian"
+    },
+    {
+      "RESTAURANT_ID": 9,
+      "RESTAURANT_NAME": "Taco Fiesta",
+      "DESCRIPTION": "A lively Mexican-inspired kitchen with tacos, burritos and loaded nachos packed with fresh toppings.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=1000&q=85",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.4,
+      "owner_user_id": 1009,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.83725,
+      "lng": 78.015113,
+      "CUISINE": "Mexican"
+    },
+    {
+      "RESTAURANT_ID": 10,
+      "RESTAURANT_NAME": "The Daily Brew Cafe",
+      "DESCRIPTION": "A relaxed cafe serving coffee, sandwiches and quick bites for study breaks and catch-ups.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1000&q=85",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.5,
+      "owner_user_id": 1010,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.820855,
+      "lng": 78.040693,
+      "CUISINE": "Cafe"
+    },
+    {
+      "RESTAURANT_ID": 11,
+      "RESTAURANT_NAME": "Paradise Biryani Point",
+      "CUISINE": "Biryani",
+      "DESCRIPTION": "Dum biryanis cooked in sealed pots.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.3,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.839551,
+      "lng": 78.040887
+    },
+    {
+      "RESTAURANT_ID": 12,
+      "RESTAURANT_NAME": "Kebab Junction",
+      "CUISINE": "Kebabs",
+      "DESCRIPTION": "Smoky grills straight from the tandoor.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.4,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.820071,
+      "lng": 78.02346
+    },
+    {
+      "RESTAURANT_ID": 13,
+      "RESTAURANT_NAME": "Amma Veg Meals",
+      "CUISINE": "South Indian",
+      "DESCRIPTION": "Homestyle vegetarian meals.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.5,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.823815,
+      "lng": 78.056836
+    },
+    {
+      "RESTAURANT_ID": 14,
+      "RESTAURANT_NAME": "Momo Station",
+      "CUISINE": "Tibetan",
+      "DESCRIPTION": "Steamed, fried and tandoori momos.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.6,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.847726,
+      "lng": 78.023487
+    },
+    {
+      "RESTAURANT_ID": 15,
+      "RESTAURANT_NAME": "Pasta La Vista",
+      "CUISINE": "Italian",
+      "DESCRIPTION": "Creamy pastas and oven bakes.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.7,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.820166,
+      "lng": 78.036276
+    },
+    {
+      "RESTAURANT_ID": 16,
+      "RESTAURANT_NAME": "Juice Junction",
+      "CUISINE": "Juices",
+      "DESCRIPTION": "Fresh juices, shakes and smoothies.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.835839,
+      "lng": 78.046471
+    },
+    {
+      "RESTAURANT_ID": 17,
+      "RESTAURANT_NAME": "Roll Express",
+      "CUISINE": "Rolls",
+      "DESCRIPTION": "Kathi rolls and wraps on the go.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.1,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.828751,
+      "lng": 78.021313
+    },
+    {
+      "RESTAURANT_ID": 18,
+      "RESTAURANT_NAME": "Punjabi Tadka",
+      "CUISINE": "North Indian",
+      "DESCRIPTION": "Hearty Punjabi curries and breads.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1600628422019-6c5c5e3f9f3d?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.2,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.814002,
+      "lng": 78.051486
+    },
+    {
+      "RESTAURANT_ID": 19,
+      "RESTAURANT_NAME": "Sea Spice",
+      "CUISINE": "Seafood",
+      "DESCRIPTION": "Coastal fish and prawn specials.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.3,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.852074,
+      "lng": 78.036175
+    },
+    {
+      "RESTAURANT_ID": 20,
+      "RESTAURANT_NAME": "Chaat Bazaar",
+      "CUISINE": "Street Food",
+      "DESCRIPTION": "Tangy chaats and street favourites.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.4,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.821954,
+      "lng": 78.032179
+    },
+    {
+      "RESTAURANT_ID": 21,
+      "RESTAURANT_NAME": "The Cake Studio",
+      "CUISINE": "Desserts",
+      "DESCRIPTION": "Cakes and bakes made daily.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.5,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.829709,
+      "lng": 78.049192
+    },
+    {
+      "RESTAURANT_ID": 22,
+      "RESTAURANT_NAME": "Tandoori Nights",
+      "CUISINE": "Mughlai",
+      "DESCRIPTION": "Rich Mughlai gravies and grills.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.6,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.837227,
+      "lng": 78.024159
+    },
+    {
+      "RESTAURANT_ID": 23,
+      "RESTAURANT_NAME": "Green Leaf Salads",
+      "CUISINE": "Healthy",
+      "DESCRIPTION": "Light bowls, salads and smoothies.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.7,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.808591,
+      "lng": 78.041706
+    },
+    {
+      "RESTAURANT_ID": 24,
+      "RESTAURANT_NAME": "Noodle Nation",
+      "CUISINE": "Chinese",
+      "DESCRIPTION": "Wok noodles and rice.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.848934,
+      "lng": 78.049214
+    },
+    {
+      "RESTAURANT_ID": 25,
+      "RESTAURANT_NAME": "Morning Glory Tiffins",
+      "CUISINE": "South Indian",
+      "DESCRIPTION": "Breakfast all day.",
+      "ADDRESS": "Kurnool, Andhra Pradesh",
+      "IMAGE_URL": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=900&q=80",
+      "IS_AVAILABLE": "Y",
+      "rating": 4.1,
+      "KITCHEN_STATUS": "OPEN",
+      "lat": 15.825662,
+      "lng": 78.029681
+    }
+  ],
+  "categories": [
+    {
+      "category_id": 1,
+      "restaurant_id": 1,
+      "category_name": "Andhra Specials",
+      "display_order": 1
+    },
+    {
+      "category_id": 2,
+      "restaurant_id": 2,
+      "category_name": "Burgers & Sides",
+      "display_order": 1
+    },
+    {
+      "category_id": 3,
+      "restaurant_id": 3,
+      "category_name": "Fresh Bowls",
+      "display_order": 1
+    },
+    {
+      "category_id": 4,
+      "restaurant_id": 4,
+      "category_name": "Pizza",
+      "display_order": 1
+    },
+    {
+      "category_id": 5,
+      "restaurant_id": 5,
+      "category_name": "Indo-Chinese",
+      "display_order": 1
+    },
+    {
+      "category_id": 6,
+      "restaurant_id": 6,
+      "category_name": "Desserts",
+      "display_order": 1
+    },
+    {
+      "category_id": 7,
+      "restaurant_id": 7,
+      "category_name": "South Indian Tiffin",
+      "display_order": 1
+    },
+    {
+      "category_id": 8,
+      "restaurant_id": 8,
+      "category_name": "North Indian",
+      "display_order": 1
+    },
+    {
+      "category_id": 9,
+      "restaurant_id": 9,
+      "category_name": "Mexican",
+      "display_order": 1
+    },
+    {
+      "category_id": 10,
+      "restaurant_id": 10,
+      "category_name": "Cafe & Sandwiches",
+      "display_order": 1
+    },
+    {
+      "category_id": 11,
+      "restaurant_id": 1,
+      "category_name": "Starters",
+      "display_order": 2
+    },
+    {
+      "category_id": 12,
+      "restaurant_id": 1,
+      "category_name": "Mains",
+      "display_order": 2
+    },
+    {
+      "category_id": 13,
+      "restaurant_id": 1,
+      "category_name": "Biryani",
+      "display_order": 2
+    },
+    {
+      "category_id": 14,
+      "restaurant_id": 1,
+      "category_name": "Breads",
+      "display_order": 2
+    },
+    {
+      "category_id": 15,
+      "restaurant_id": 1,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 16,
+      "restaurant_id": 2,
+      "category_name": "Burgers",
+      "display_order": 2
+    },
+    {
+      "category_id": 17,
+      "restaurant_id": 2,
+      "category_name": "Sides",
+      "display_order": 2
+    },
+    {
+      "category_id": 18,
+      "restaurant_id": 2,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 19,
+      "restaurant_id": 3,
+      "category_name": "Salads",
+      "display_order": 2
+    },
+    {
+      "category_id": 20,
+      "restaurant_id": 3,
+      "category_name": "Wraps",
+      "display_order": 2
+    },
+    {
+      "category_id": 21,
+      "restaurant_id": 3,
+      "category_name": "Bowls",
+      "display_order": 2
+    },
+    {
+      "category_id": 22,
+      "restaurant_id": 3,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 23,
+      "restaurant_id": 4,
+      "category_name": "Sides",
+      "display_order": 2
+    },
+    {
+      "category_id": 24,
+      "restaurant_id": 4,
+      "category_name": "Pasta",
+      "display_order": 2
+    },
+    {
+      "category_id": 25,
+      "restaurant_id": 4,
+      "category_name": "Desserts",
+      "display_order": 2
+    },
+    {
+      "category_id": 26,
+      "restaurant_id": 5,
+      "category_name": "Noodles",
+      "display_order": 2
+    },
+    {
+      "category_id": 27,
+      "restaurant_id": 5,
+      "category_name": "Rice",
+      "display_order": 2
+    },
+    {
+      "category_id": 28,
+      "restaurant_id": 5,
+      "category_name": "Starters",
+      "display_order": 2
+    },
+    {
+      "category_id": 29,
+      "restaurant_id": 5,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 30,
+      "restaurant_id": 6,
+      "category_name": "Ice Cream",
+      "display_order": 2
+    },
+    {
+      "category_id": 31,
+      "restaurant_id": 6,
+      "category_name": "Cakes",
+      "display_order": 2
+    },
+    {
+      "category_id": 32,
+      "restaurant_id": 6,
+      "category_name": "Waffles",
+      "display_order": 2
+    },
+    {
+      "category_id": 33,
+      "restaurant_id": 6,
+      "category_name": "Shakes",
+      "display_order": 2
+    },
+    {
+      "category_id": 34,
+      "restaurant_id": 7,
+      "category_name": "Dosa",
+      "display_order": 2
+    },
+    {
+      "category_id": 35,
+      "restaurant_id": 7,
+      "category_name": "Tiffin",
+      "display_order": 2
+    },
+    {
+      "category_id": 36,
+      "restaurant_id": 7,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 37,
+      "restaurant_id": 8,
+      "category_name": "Starters",
+      "display_order": 2
+    },
+    {
+      "category_id": 38,
+      "restaurant_id": 8,
+      "category_name": "Mains",
+      "display_order": 2
+    },
+    {
+      "category_id": 39,
+      "restaurant_id": 8,
+      "category_name": "Breads",
+      "display_order": 2
+    },
+    {
+      "category_id": 40,
+      "restaurant_id": 8,
+      "category_name": "Rice",
+      "display_order": 2
+    },
+    {
+      "category_id": 41,
+      "restaurant_id": 8,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 42,
+      "restaurant_id": 9,
+      "category_name": "Tacos",
+      "display_order": 2
+    },
+    {
+      "category_id": 43,
+      "restaurant_id": 9,
+      "category_name": "Burritos",
+      "display_order": 2
+    },
+    {
+      "category_id": 44,
+      "restaurant_id": 9,
+      "category_name": "Sides",
+      "display_order": 2
+    },
+    {
+      "category_id": 45,
+      "restaurant_id": 9,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 46,
+      "restaurant_id": 10,
+      "category_name": "Coffee",
+      "display_order": 2
+    },
+    {
+      "category_id": 47,
+      "restaurant_id": 10,
+      "category_name": "Sandwiches",
+      "display_order": 2
+    },
+    {
+      "category_id": 48,
+      "restaurant_id": 10,
+      "category_name": "Snacks",
+      "display_order": 2
+    },
+    {
+      "category_id": 49,
+      "restaurant_id": 10,
+      "category_name": "Desserts",
+      "display_order": 2
+    },
+    {
+      "category_id": 50,
+      "restaurant_id": 11,
+      "category_name": "Biryani",
+      "display_order": 2
+    },
+    {
+      "category_id": 51,
+      "restaurant_id": 11,
+      "category_name": "Starters",
+      "display_order": 2
+    },
+    {
+      "category_id": 52,
+      "restaurant_id": 11,
+      "category_name": "Sides",
+      "display_order": 2
+    },
+    {
+      "category_id": 53,
+      "restaurant_id": 11,
+      "category_name": "Desserts",
+      "display_order": 2
+    },
+    {
+      "category_id": 54,
+      "restaurant_id": 12,
+      "category_name": "Kebabs",
+      "display_order": 2
+    },
+    {
+      "category_id": 55,
+      "restaurant_id": 12,
+      "category_name": "Breads",
+      "display_order": 2
+    },
+    {
+      "category_id": 56,
+      "restaurant_id": 12,
+      "category_name": "Rolls",
+      "display_order": 2
+    },
+    {
+      "category_id": 57,
+      "restaurant_id": 13,
+      "category_name": "Meals",
+      "display_order": 2
+    },
+    {
+      "category_id": 58,
+      "restaurant_id": 13,
+      "category_name": "Rice",
+      "display_order": 2
+    },
+    {
+      "category_id": 59,
+      "restaurant_id": 13,
+      "category_name": "Mains",
+      "display_order": 2
+    },
+    {
+      "category_id": 60,
+      "restaurant_id": 13,
+      "category_name": "Desserts",
+      "display_order": 2
+    },
+    {
+      "category_id": 61,
+      "restaurant_id": 13,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 62,
+      "restaurant_id": 14,
+      "category_name": "Momos",
+      "display_order": 2
+    },
+    {
+      "category_id": 63,
+      "restaurant_id": 14,
+      "category_name": "Noodles",
+      "display_order": 2
+    },
+    {
+      "category_id": 64,
+      "restaurant_id": 14,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 65,
+      "restaurant_id": 15,
+      "category_name": "Pasta",
+      "display_order": 2
+    },
+    {
+      "category_id": 66,
+      "restaurant_id": 15,
+      "category_name": "Sides",
+      "display_order": 2
+    },
+    {
+      "category_id": 67,
+      "restaurant_id": 15,
+      "category_name": "Salads",
+      "display_order": 2
+    },
+    {
+      "category_id": 68,
+      "restaurant_id": 15,
+      "category_name": "Desserts",
+      "display_order": 2
+    },
+    {
+      "category_id": 69,
+      "restaurant_id": 15,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 70,
+      "restaurant_id": 16,
+      "category_name": "Juices",
+      "display_order": 2
+    },
+    {
+      "category_id": 71,
+      "restaurant_id": 16,
+      "category_name": "Shakes",
+      "display_order": 2
+    },
+    {
+      "category_id": 72,
+      "restaurant_id": 16,
+      "category_name": "Smoothies",
+      "display_order": 2
+    },
+    {
+      "category_id": 73,
+      "restaurant_id": 16,
+      "category_name": "Bowls",
+      "display_order": 2
+    },
+    {
+      "category_id": 74,
+      "restaurant_id": 17,
+      "category_name": "Rolls",
+      "display_order": 2
+    },
+    {
+      "category_id": 75,
+      "restaurant_id": 17,
+      "category_name": "Wraps",
+      "display_order": 2
+    },
+    {
+      "category_id": 76,
+      "restaurant_id": 17,
+      "category_name": "Sides",
+      "display_order": 2
+    },
+    {
+      "category_id": 77,
+      "restaurant_id": 17,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 78,
+      "restaurant_id": 18,
+      "category_name": "Mains",
+      "display_order": 2
+    },
+    {
+      "category_id": 79,
+      "restaurant_id": 18,
+      "category_name": "Breads",
+      "display_order": 2
+    },
+    {
+      "category_id": 80,
+      "restaurant_id": 18,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 81,
+      "restaurant_id": 19,
+      "category_name": "Meals",
+      "display_order": 2
+    },
+    {
+      "category_id": 82,
+      "restaurant_id": 19,
+      "category_name": "Biryani",
+      "display_order": 2
+    },
+    {
+      "category_id": 83,
+      "restaurant_id": 19,
+      "category_name": "Starters",
+      "display_order": 2
+    },
+    {
+      "category_id": 84,
+      "restaurant_id": 19,
+      "category_name": "Rice",
+      "display_order": 2
+    },
+    {
+      "category_id": 85,
+      "restaurant_id": 19,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 86,
+      "restaurant_id": 20,
+      "category_name": "Chaat",
+      "display_order": 2
+    },
+    {
+      "category_id": 87,
+      "restaurant_id": 20,
+      "category_name": "Mains",
+      "display_order": 2
+    },
+    {
+      "category_id": 88,
+      "restaurant_id": 20,
+      "category_name": "Snacks",
+      "display_order": 2
+    },
+    {
+      "category_id": 89,
+      "restaurant_id": 20,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 90,
+      "restaurant_id": 21,
+      "category_name": "Cakes",
+      "display_order": 2
+    },
+    {
+      "category_id": 91,
+      "restaurant_id": 21,
+      "category_name": "Bakes",
+      "display_order": 2
+    },
+    {
+      "category_id": 92,
+      "restaurant_id": 21,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 93,
+      "restaurant_id": 21,
+      "category_name": "Waffles",
+      "display_order": 2
+    },
+    {
+      "category_id": 94,
+      "restaurant_id": 22,
+      "category_name": "Mains",
+      "display_order": 2
+    },
+    {
+      "category_id": 95,
+      "restaurant_id": 22,
+      "category_name": "Starters",
+      "display_order": 2
+    },
+    {
+      "category_id": 96,
+      "restaurant_id": 22,
+      "category_name": "Breads",
+      "display_order": 2
+    },
+    {
+      "category_id": 97,
+      "restaurant_id": 22,
+      "category_name": "Rice",
+      "display_order": 2
+    },
+    {
+      "category_id": 98,
+      "restaurant_id": 22,
+      "category_name": "Desserts",
+      "display_order": 2
+    },
+    {
+      "category_id": 99,
+      "restaurant_id": 23,
+      "category_name": "Salads",
+      "display_order": 2
+    },
+    {
+      "category_id": 100,
+      "restaurant_id": 23,
+      "category_name": "Bowls",
+      "display_order": 2
+    },
+    {
+      "category_id": 101,
+      "restaurant_id": 23,
+      "category_name": "Sandwiches",
+      "display_order": 2
+    },
+    {
+      "category_id": 102,
+      "restaurant_id": 23,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 103,
+      "restaurant_id": 24,
+      "category_name": "Noodles",
+      "display_order": 2
+    },
+    {
+      "category_id": 104,
+      "restaurant_id": 24,
+      "category_name": "Rice",
+      "display_order": 2
+    },
+    {
+      "category_id": 105,
+      "restaurant_id": 24,
+      "category_name": "Starters",
+      "display_order": 2
+    },
+    {
+      "category_id": 106,
+      "restaurant_id": 24,
+      "category_name": "Drinks",
+      "display_order": 2
+    },
+    {
+      "category_id": 107,
+      "restaurant_id": 25,
+      "category_name": "Tiffin",
+      "display_order": 2
+    },
+    {
+      "category_id": 108,
+      "restaurant_id": 25,
+      "category_name": "Dosa",
+      "display_order": 2
+    },
+    {
+      "category_id": 109,
+      "restaurant_id": 25,
+      "category_name": "Drinks",
+      "display_order": 2
+    }
+  ],
+  "dishes": [
+    {
+      "item_id": 1,
+      "restaurant_id": 1,
+      "category_id": 1,
+      "category_name": "Andhra Specials",
+      "item_name": "Andhra Chicken Dum Biryani",
+      "description": "Aromatic basmati rice layered with tender chicken, fried onions and a lively Andhra masala.",
+      "price": 260,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 29,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 2,
+      "restaurant_id": 1,
+      "category_id": 1,
+      "category_name": "Andhra Specials",
+      "item_name": "Gongura Paneer Rice",
+      "description": "Tangy gongura leaf masala tossed with paneer and steamed rice.",
+      "price": 220,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 3,
+      "restaurant_id": 1,
+      "category_id": 1,
+      "category_name": "Andhra Specials",
+      "item_name": "Rayalaseema Mutton Curry Meal",
+      "description": "A hearty regional meal with spicy mutton curry, rice, dal and seasonal sides.",
+      "price": 340,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 4,
+      "restaurant_id": 1,
+      "category_id": 1,
+      "category_name": "Andhra Specials",
+      "item_name": "Andhra Veg Meals",
+      "description": "A traditional spread of rice, pappu, seasonal curry, rasam, pickle and curd.",
+      "price": 180,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 5,
+      "restaurant_id": 2,
+      "category_id": 2,
+      "category_name": "Burgers & Sides",
+      "item_name": "Classic Cheese Burger",
+      "description": "Grilled chicken patty with cheddar, lettuce, tomato and house burger sauce.",
+      "price": 210,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 6,
+      "restaurant_id": 2,
+      "category_id": 2,
+      "category_name": "Burgers & Sides",
+      "item_name": "Crispy Veg Supreme Burger",
+      "description": "Crunchy vegetable patty with cheese, lettuce and a creamy pepper dressing.",
+      "price": 180,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 7,
+      "restaurant_id": 2,
+      "category_id": 2,
+      "category_name": "Burgers & Sides",
+      "item_name": "BBQ Paneer Burger",
+      "description": "Grilled paneer, smoky barbecue sauce, onion rings and fresh lettuce.",
+      "price": 195,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 8,
+      "restaurant_id": 2,
+      "category_id": 2,
+      "category_name": "Burgers & Sides",
+      "item_name": "Peri Peri Loaded Fries",
+      "description": "Golden fries tossed in peri-peri seasoning with a cheese drizzle.",
+      "price": 130,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 9,
+      "restaurant_id": 3,
+      "category_id": 3,
+      "category_name": "Fresh Bowls",
+      "item_name": "Mediterranean Chickpea Bowl",
+      "description": "Chickpeas, cucumber, tomato, greens and herbed rice with lemon dressing.",
+      "price": 210,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 10,
+      "restaurant_id": 3,
+      "category_id": 3,
+      "category_name": "Fresh Bowls",
+      "item_name": "Paneer Tikka Grain Bowl",
+      "description": "Spiced paneer, brown rice, crunchy vegetables and mint yogurt dressing.",
+      "price": 230,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 11,
+      "restaurant_id": 3,
+      "category_id": 3,
+      "category_name": "Fresh Bowls",
+      "item_name": "Grilled Chicken Power Bowl",
+      "description": "Grilled chicken, quinoa, greens and roasted vegetables with a light dressing.",
+      "price": 270,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 12,
+      "restaurant_id": 3,
+      "category_id": 3,
+      "category_name": "Fresh Bowls",
+      "item_name": "Avocado Corn Salad",
+      "description": "Creamy avocado with sweet corn, tomato, cucumber and lime.",
+      "price": 190,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 13,
+      "restaurant_id": 4,
+      "category_id": 4,
+      "category_name": "Pizza",
+      "item_name": "Margherita Pizza",
+      "description": "Classic tomato sauce, mozzarella and fresh basil on a crisp golden base.",
+      "price": 240,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 14,
+      "restaurant_id": 4,
+      "category_id": 4,
+      "category_name": "Pizza",
+      "item_name": "Farmhouse Pizza",
+      "description": "Onion, capsicum, mushroom and tomato with mozzarella and Italian herbs.",
+      "price": 290,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 15,
+      "restaurant_id": 4,
+      "category_id": 4,
+      "category_name": "Pizza",
+      "item_name": "Spicy Chicken Tikka Pizza",
+      "description": "Tandoori chicken, onion, capsicum and cheese with a spicy tikka sauce.",
+      "price": 340,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 16,
+      "restaurant_id": 4,
+      "category_id": 4,
+      "category_name": "Pizza",
+      "item_name": "Four Cheese Pizza",
+      "description": "A rich blend of mozzarella, cheddar, parmesan and creamy cheese sauce.",
+      "price": 330,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 17,
+      "restaurant_id": 5,
+      "category_id": 5,
+      "category_name": "Indo-Chinese",
+      "item_name": "Veg Hakka Noodles",
+      "description": "Wok-tossed noodles with cabbage, carrot, capsicum and a savoury soy blend.",
+      "price": 180,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 18,
+      "restaurant_id": 5,
+      "category_id": 5,
+      "category_name": "Indo-Chinese",
+      "item_name": "Chicken Schezwan Fried Rice",
+      "description": "Fried rice with chicken, vegetables and a bold, spicy Schezwan sauce.",
+      "price": 230,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 19,
+      "restaurant_id": 5,
+      "category_id": 5,
+      "category_name": "Indo-Chinese",
+      "item_name": "Chilli Paneer",
+      "description": "Crisp paneer cubes tossed with peppers, onion and tangy chilli sauce.",
+      "price": 220,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 20,
+      "restaurant_id": 5,
+      "category_id": 5,
+      "category_name": "Indo-Chinese",
+      "item_name": "Veg Manchurian",
+      "description": "Vegetable dumplings coated in a glossy garlic, ginger and soy sauce.",
+      "price": 190,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 21,
+      "restaurant_id": 6,
+      "category_id": 6,
+      "category_name": "Desserts",
+      "item_name": "Belgian Chocolate Waffle",
+      "description": "Warm waffle topped with Belgian chocolate sauce and chocolate flakes.",
+      "price": 170,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 22,
+      "restaurant_id": 6,
+      "category_id": 6,
+      "category_name": "Desserts",
+      "item_name": "Classic Blueberry Cheesecake",
+      "description": "Creamy baked cheesecake with a bright blueberry topping and biscuit base.",
+      "price": 190,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 23,
+      "restaurant_id": 6,
+      "category_id": 6,
+      "category_name": "Desserts",
+      "item_name": "Hot Fudge Brownie",
+      "description": "Warm chocolate brownie served with rich fudge sauce.",
+      "price": 160,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 24,
+      "restaurant_id": 6,
+      "category_id": 6,
+      "category_name": "Desserts",
+      "item_name": "Strawberry Pancake Stack",
+      "description": "Fluffy pancakes layered with strawberries and a light vanilla cream.",
+      "price": 180,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 25,
+      "restaurant_id": 7,
+      "category_id": 7,
+      "category_name": "South Indian Tiffin",
+      "item_name": "Ghee Masala Dosa",
+      "description": "Crisp dosa brushed with ghee and filled with spiced potato masala.",
+      "price": 120,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 26,
+      "restaurant_id": 7,
+      "category_id": 7,
+      "category_name": "South Indian Tiffin",
+      "item_name": "Idli Sambar Combo",
+      "description": "Soft steamed idlis served with hot sambar and coconut chutney.",
+      "price": 90,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 27,
+      "restaurant_id": 7,
+      "category_id": 7,
+      "category_name": "South Indian Tiffin",
+      "item_name": "Pesarattu Upma",
+      "description": "Green gram dosa filled with upma, served with ginger chutney.",
+      "price": 130,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 28,
+      "restaurant_id": 7,
+      "category_id": 7,
+      "category_name": "South Indian Tiffin",
+      "item_name": "Mysore Bonda",
+      "description": "Golden, fluffy lentil fritters served with coconut chutney.",
+      "price": 100,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 29,
+      "restaurant_id": 8,
+      "category_id": 8,
+      "category_name": "North Indian",
+      "item_name": "Paneer Butter Masala",
+      "description": "Paneer simmered in a creamy tomato and cashew gravy with mild spices.",
+      "price": 230,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 30,
+      "restaurant_id": 8,
+      "category_id": 8,
+      "category_name": "North Indian",
+      "item_name": "Dal Makhani",
+      "description": "Slow-cooked black lentils finished with butter, cream and warming spices.",
+      "price": 190,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 31,
+      "restaurant_id": 8,
+      "category_id": 8,
+      "category_name": "North Indian",
+      "item_name": "Butter Chicken",
+      "description": "Tender chicken pieces in a velvety tomato-butter gravy.",
+      "price": 280,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 32,
+      "restaurant_id": 8,
+      "category_id": 8,
+      "category_name": "North Indian",
+      "item_name": "Garlic Butter Naan",
+      "description": "Soft tandoor naan brushed with butter, garlic and coriander.",
+      "price": 65,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1600628422019-6c5c5e3f9f3d?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 33,
+      "restaurant_id": 9,
+      "category_id": 9,
+      "category_name": "Mexican",
+      "item_name": "Paneer Tikka Tacos",
+      "description": "Soft tortillas filled with paneer tikka, crunchy slaw and coriander lime sauce.",
+      "price": 190,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 34,
+      "restaurant_id": 9,
+      "category_id": 9,
+      "category_name": "Mexican",
+      "item_name": "Chicken Burrito Bowl",
+      "description": "Rice, grilled chicken, beans, corn, salsa and a creamy chipotle dressing.",
+      "price": 260,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 35,
+      "restaurant_id": 9,
+      "category_id": 9,
+      "category_name": "Mexican",
+      "item_name": "Loaded Cheese Nachos",
+      "description": "Crispy tortilla chips topped with melted cheese, salsa, jalapeños and beans.",
+      "price": 180,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 36,
+      "restaurant_id": 9,
+      "category_id": 9,
+      "category_name": "Mexican",
+      "item_name": "Bean & Corn Quesadilla",
+      "description": "Toasted tortilla filled with beans, sweet corn, peppers and melted cheese.",
+      "price": 170,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 37,
+      "restaurant_id": 10,
+      "category_id": 10,
+      "category_name": "Cafe & Sandwiches",
+      "item_name": "Cappuccino",
+      "description": "Fresh espresso topped with steamed milk and a smooth layer of foam.",
+      "price": 120,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 38,
+      "restaurant_id": 10,
+      "category_id": 10,
+      "category_name": "Cafe & Sandwiches",
+      "item_name": "Cold Coffee",
+      "description": "Chilled coffee blended with milk and ice for a creamy refreshment.",
+      "price": 140,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 39,
+      "restaurant_id": 10,
+      "category_id": 10,
+      "category_name": "Cafe & Sandwiches",
+      "item_name": "Grilled Veg Sandwich",
+      "description": "Toasted bread filled with vegetables, cheese and a light herb spread.",
+      "price": 150,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 40,
+      "restaurant_id": 10,
+      "category_id": 10,
+      "category_name": "Cafe & Sandwiches",
+      "item_name": "Chicken Club Sandwich",
+      "description": "Layered sandwich with grilled chicken, lettuce, tomato and house dressing.",
+      "price": 210,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1553909489-cd47e0ef937f?auto=format&fit=crop&w=900&q=85",
+      "quantity_on_hand": 30,
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "item_id": 41,
+      "restaurant_id": 1,
+      "category_id": 11,
+      "category_name": "Starters",
+      "item_name": "Chicken 65",
+      "description": "Chicken 65, freshly made to order.",
+      "price": 220,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 42,
+      "restaurant_id": 1,
+      "category_id": 11,
+      "category_name": "Starters",
+      "item_name": "Paneer 65",
+      "description": "Paneer 65, freshly made to order.",
+      "price": 200,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 43,
+      "restaurant_id": 1,
+      "category_id": 12,
+      "category_name": "Mains",
+      "item_name": "Gutti Vankaya Curry",
+      "description": "Gutti Vankaya Curry, freshly made to order.",
+      "price": 170,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 44,
+      "restaurant_id": 1,
+      "category_id": 12,
+      "category_name": "Mains",
+      "item_name": "Natu Kodi Curry",
+      "description": "Natu Kodi Curry, freshly made to order.",
+      "price": 320,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 45,
+      "restaurant_id": 1,
+      "category_id": 13,
+      "category_name": "Biryani",
+      "item_name": "Mutton Biryani",
+      "description": "Mutton Biryani, freshly made to order.",
+      "price": 360,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 46,
+      "restaurant_id": 1,
+      "category_id": 13,
+      "category_name": "Biryani",
+      "item_name": "Veg Dum Biryani",
+      "description": "Veg Dum Biryani, freshly made to order.",
+      "price": 190,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 47,
+      "restaurant_id": 1,
+      "category_id": 14,
+      "category_name": "Breads",
+      "item_name": "Butter Roti",
+      "description": "Butter Roti, freshly made to order.",
+      "price": 30,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1600628422019-6c5c5e3f9f3d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 48,
+      "restaurant_id": 1,
+      "category_id": 15,
+      "category_name": "Drinks",
+      "item_name": "Sweet Lassi",
+      "description": "Sweet Lassi, freshly made to order.",
+      "price": 70,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 49,
+      "restaurant_id": 2,
+      "category_id": 16,
+      "category_name": "Burgers",
+      "item_name": "Double Patty Chicken Burger",
+      "description": "Double Patty Chicken Burger, freshly made to order.",
+      "price": 270,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 50,
+      "restaurant_id": 2,
+      "category_id": 16,
+      "category_name": "Burgers",
+      "item_name": "Mushroom Swiss Burger",
+      "description": "Mushroom Swiss Burger, freshly made to order.",
+      "price": 220,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 51,
+      "restaurant_id": 2,
+      "category_id": 16,
+      "category_name": "Burgers",
+      "item_name": "Aloo Tikki Burger",
+      "description": "Aloo Tikki Burger, freshly made to order.",
+      "price": 99,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 52,
+      "restaurant_id": 2,
+      "category_id": 17,
+      "category_name": "Sides",
+      "item_name": "Classic Salted Fries",
+      "description": "Classic Salted Fries, freshly made to order.",
+      "price": 100,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 53,
+      "restaurant_id": 2,
+      "category_id": 17,
+      "category_name": "Sides",
+      "item_name": "Chicken Nuggets Bowl",
+      "description": "Chicken Nuggets Bowl, freshly made to order.",
+      "price": 160,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 54,
+      "restaurant_id": 2,
+      "category_id": 17,
+      "category_name": "Sides",
+      "item_name": "Onion Ring Bowl",
+      "description": "Onion Ring Bowl, freshly made to order.",
+      "price": 120,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 55,
+      "restaurant_id": 2,
+      "category_id": 18,
+      "category_name": "Drinks",
+      "item_name": "Chocolate Shake",
+      "description": "Chocolate Shake, freshly made to order.",
+      "price": 150,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 56,
+      "restaurant_id": 2,
+      "category_id": 18,
+      "category_name": "Drinks",
+      "item_name": "Mint Lime Soda",
+      "description": "Mint Lime Soda, freshly made to order.",
+      "price": 70,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 57,
+      "restaurant_id": 3,
+      "category_id": 19,
+      "category_name": "Salads",
+      "item_name": "Greek Salad",
+      "description": "Greek Salad, freshly made to order.",
+      "price": 180,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 58,
+      "restaurant_id": 3,
+      "category_id": 19,
+      "category_name": "Salads",
+      "item_name": "Chicken Caesar Salad",
+      "description": "Chicken Caesar Salad, freshly made to order.",
+      "price": 240,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 59,
+      "restaurant_id": 3,
+      "category_id": 20,
+      "category_name": "Wraps",
+      "item_name": "Falafel Wrap",
+      "description": "Falafel Wrap, freshly made to order.",
+      "price": 190,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 60,
+      "restaurant_id": 3,
+      "category_id": 20,
+      "category_name": "Wraps",
+      "item_name": "Grilled Chicken Wrap",
+      "description": "Grilled Chicken Wrap, freshly made to order.",
+      "price": 220,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 61,
+      "restaurant_id": 3,
+      "category_id": 21,
+      "category_name": "Bowls",
+      "item_name": "Sprouts Power Bowl",
+      "description": "Sprouts Power Bowl, freshly made to order.",
+      "price": 160,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 62,
+      "restaurant_id": 3,
+      "category_id": 22,
+      "category_name": "Drinks",
+      "item_name": "Berry Smoothie",
+      "description": "Berry Smoothie, freshly made to order.",
+      "price": 170,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 63,
+      "restaurant_id": 3,
+      "category_id": 22,
+      "category_name": "Drinks",
+      "item_name": "Fresh Orange Juice",
+      "description": "Fresh Orange Juice, freshly made to order.",
+      "price": 110,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 64,
+      "restaurant_id": 4,
+      "category_id": 4,
+      "category_name": "Pizza",
+      "item_name": "Veggie Supreme Pizza",
+      "description": "Veggie Supreme Pizza, freshly made to order.",
+      "price": 310,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 65,
+      "restaurant_id": 4,
+      "category_id": 4,
+      "category_name": "Pizza",
+      "item_name": "Paneer Makhani Pizza",
+      "description": "Paneer Makhani Pizza, freshly made to order.",
+      "price": 320,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 66,
+      "restaurant_id": 4,
+      "category_id": 4,
+      "category_name": "Pizza",
+      "item_name": "Chicken Pepperoni Pizza",
+      "description": "Chicken Pepperoni Pizza, freshly made to order.",
+      "price": 360,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 67,
+      "restaurant_id": 4,
+      "category_id": 23,
+      "category_name": "Sides",
+      "item_name": "Garlic Bread",
+      "description": "Garlic Bread, freshly made to order.",
+      "price": 120,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 68,
+      "restaurant_id": 4,
+      "category_id": 23,
+      "category_name": "Sides",
+      "item_name": "Cheesy Garlic Bread",
+      "description": "Cheesy Garlic Bread, freshly made to order.",
+      "price": 160,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 69,
+      "restaurant_id": 4,
+      "category_id": 24,
+      "category_name": "Pasta",
+      "item_name": "White Sauce Pasta",
+      "description": "White Sauce Pasta, freshly made to order.",
+      "price": 220,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 70,
+      "restaurant_id": 4,
+      "category_id": 24,
+      "category_name": "Pasta",
+      "item_name": "Chicken Red Sauce Pasta",
+      "description": "Chicken Red Sauce Pasta, freshly made to order.",
+      "price": 260,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 71,
+      "restaurant_id": 4,
+      "category_id": 25,
+      "category_name": "Desserts",
+      "item_name": "Choco Lava Cake",
+      "description": "Choco Lava Cake, freshly made to order.",
+      "price": 110,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 72,
+      "restaurant_id": 5,
+      "category_id": 26,
+      "category_name": "Noodles",
+      "item_name": "Chicken Hakka Noodles",
+      "description": "Chicken Hakka Noodles, freshly made to order.",
+      "price": 220,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 73,
+      "restaurant_id": 5,
+      "category_id": 27,
+      "category_name": "Rice",
+      "item_name": "Veg Fried Rice",
+      "description": "Veg Fried Rice, freshly made to order.",
+      "price": 170,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 74,
+      "restaurant_id": 5,
+      "category_id": 27,
+      "category_name": "Rice",
+      "item_name": "Egg Fried Rice",
+      "description": "Egg Fried Rice, freshly made to order.",
+      "price": 190,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 75,
+      "restaurant_id": 5,
+      "category_id": 28,
+      "category_name": "Starters",
+      "item_name": "Chicken Manchurian",
+      "description": "Chicken Manchurian, freshly made to order.",
+      "price": 240,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 76,
+      "restaurant_id": 5,
+      "category_id": 28,
+      "category_name": "Starters",
+      "item_name": "Veg Momos",
+      "description": "Veg Momos, freshly made to order.",
+      "price": 120,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 77,
+      "restaurant_id": 5,
+      "category_id": 28,
+      "category_name": "Starters",
+      "item_name": "Chicken Momos",
+      "description": "Chicken Momos, freshly made to order.",
+      "price": 150,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 78,
+      "restaurant_id": 5,
+      "category_id": 29,
+      "category_name": "Drinks",
+      "item_name": "Lemon Soda",
+      "description": "Lemon Soda, freshly made to order.",
+      "price": 60,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 79,
+      "restaurant_id": 6,
+      "category_id": 30,
+      "category_name": "Ice Cream",
+      "item_name": "Vanilla Ice Cream Scoop",
+      "description": "Vanilla Ice Cream Scoop, freshly made to order.",
+      "price": 70,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 80,
+      "restaurant_id": 6,
+      "category_id": 30,
+      "category_name": "Ice Cream",
+      "item_name": "Chocolate Sundae",
+      "description": "Chocolate Sundae, freshly made to order.",
+      "price": 150,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 81,
+      "restaurant_id": 6,
+      "category_id": 31,
+      "category_name": "Cakes",
+      "item_name": "Red Velvet Cake",
+      "description": "Red Velvet Cake, freshly made to order.",
+      "price": 180,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 82,
+      "restaurant_id": 6,
+      "category_id": 32,
+      "category_name": "Waffles",
+      "item_name": "Nutella Waffle",
+      "description": "Nutella Waffle, freshly made to order.",
+      "price": 200,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 83,
+      "restaurant_id": 6,
+      "category_id": 33,
+      "category_name": "Shakes",
+      "item_name": "Oreo Milkshake",
+      "description": "Oreo Milkshake, freshly made to order.",
+      "price": 160,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 84,
+      "restaurant_id": 6,
+      "category_id": 33,
+      "category_name": "Shakes",
+      "item_name": "Mango Shake",
+      "description": "Mango Shake, freshly made to order.",
+      "price": 140,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 85,
+      "restaurant_id": 6,
+      "category_id": 30,
+      "category_name": "Ice Cream",
+      "item_name": "Kulfi Falooda",
+      "description": "Kulfi Falooda, freshly made to order.",
+      "price": 130,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 86,
+      "restaurant_id": 7,
+      "category_id": 34,
+      "category_name": "Dosa",
+      "item_name": "Plain Dosa",
+      "description": "Plain Dosa, freshly made to order.",
+      "price": 80,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 87,
+      "restaurant_id": 7,
+      "category_id": 34,
+      "category_name": "Dosa",
+      "item_name": "Onion Dosa",
+      "description": "Onion Dosa, freshly made to order.",
+      "price": 100,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 88,
+      "restaurant_id": 7,
+      "category_id": 34,
+      "category_name": "Dosa",
+      "item_name": "Onion Uttapam",
+      "description": "Onion Uttapam, freshly made to order.",
+      "price": 110,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 89,
+      "restaurant_id": 7,
+      "category_id": 35,
+      "category_name": "Tiffin",
+      "item_name": "Medu Vada",
+      "description": "Medu Vada, freshly made to order.",
+      "price": 80,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 90,
+      "restaurant_id": 7,
+      "category_id": 35,
+      "category_name": "Tiffin",
+      "item_name": "Ven Pongal",
+      "description": "Ven Pongal, freshly made to order.",
+      "price": 110,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 91,
+      "restaurant_id": 7,
+      "category_id": 35,
+      "category_name": "Tiffin",
+      "item_name": "Poori Curry",
+      "description": "Poori Curry, freshly made to order.",
+      "price": 100,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 92,
+      "restaurant_id": 7,
+      "category_id": 36,
+      "category_name": "Drinks",
+      "item_name": "Filter Coffee",
+      "description": "Filter Coffee, freshly made to order.",
+      "price": 40,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 93,
+      "restaurant_id": 7,
+      "category_id": 36,
+      "category_name": "Drinks",
+      "item_name": "Masala Tea",
+      "description": "Masala Tea, freshly made to order.",
+      "price": 30,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 94,
+      "restaurant_id": 8,
+      "category_id": 37,
+      "category_name": "Starters",
+      "item_name": "Paneer Tikka",
+      "description": "Paneer Tikka, freshly made to order.",
+      "price": 240,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 95,
+      "restaurant_id": 8,
+      "category_id": 37,
+      "category_name": "Starters",
+      "item_name": "Chicken Tikka",
+      "description": "Chicken Tikka, freshly made to order.",
+      "price": 280,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 96,
+      "restaurant_id": 8,
+      "category_id": 38,
+      "category_name": "Mains",
+      "item_name": "Kadai Paneer",
+      "description": "Kadai Paneer, freshly made to order.",
+      "price": 240,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 97,
+      "restaurant_id": 8,
+      "category_id": 38,
+      "category_name": "Mains",
+      "item_name": "Chicken Curry",
+      "description": "Chicken Curry, freshly made to order.",
+      "price": 260,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 98,
+      "restaurant_id": 8,
+      "category_id": 39,
+      "category_name": "Breads",
+      "item_name": "Tandoori Roti",
+      "description": "Tandoori Roti, freshly made to order.",
+      "price": 25,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1600628422019-6c5c5e3f9f3d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 99,
+      "restaurant_id": 8,
+      "category_id": 39,
+      "category_name": "Breads",
+      "item_name": "Aloo Paratha",
+      "description": "Aloo Paratha, freshly made to order.",
+      "price": 90,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1600628422019-6c5c5e3f9f3d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 100,
+      "restaurant_id": 8,
+      "category_id": 40,
+      "category_name": "Rice",
+      "item_name": "Jeera Pulao",
+      "description": "Jeera Pulao, freshly made to order.",
+      "price": 150,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 101,
+      "restaurant_id": 8,
+      "category_id": 41,
+      "category_name": "Drinks",
+      "item_name": "Mango Lassi",
+      "description": "Mango Lassi, freshly made to order.",
+      "price": 90,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 102,
+      "restaurant_id": 9,
+      "category_id": 42,
+      "category_name": "Tacos",
+      "item_name": "Chicken Tacos",
+      "description": "Chicken Tacos, freshly made to order.",
+      "price": 220,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 103,
+      "restaurant_id": 9,
+      "category_id": 42,
+      "category_name": "Tacos",
+      "item_name": "Bean Tacos",
+      "description": "Bean Tacos, freshly made to order.",
+      "price": 170,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 104,
+      "restaurant_id": 9,
+      "category_id": 43,
+      "category_name": "Burritos",
+      "item_name": "Veg Burrito",
+      "description": "Veg Burrito, freshly made to order.",
+      "price": 200,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 105,
+      "restaurant_id": 9,
+      "category_id": 43,
+      "category_name": "Burritos",
+      "item_name": "Chicken Burrito",
+      "description": "Chicken Burrito, freshly made to order.",
+      "price": 250,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 106,
+      "restaurant_id": 9,
+      "category_id": 44,
+      "category_name": "Sides",
+      "item_name": "Chicken Quesadilla",
+      "description": "Chicken Quesadilla, freshly made to order.",
+      "price": 230,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 107,
+      "restaurant_id": 9,
+      "category_id": 44,
+      "category_name": "Sides",
+      "item_name": "Mexican Fries",
+      "description": "Mexican Fries, freshly made to order.",
+      "price": 150,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 108,
+      "restaurant_id": 9,
+      "category_id": 45,
+      "category_name": "Drinks",
+      "item_name": "Virgin Mojito",
+      "description": "Virgin Mojito, freshly made to order.",
+      "price": 120,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 109,
+      "restaurant_id": 10,
+      "category_id": 46,
+      "category_name": "Coffee",
+      "item_name": "Latte",
+      "description": "Latte, freshly made to order.",
+      "price": 140,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 110,
+      "restaurant_id": 10,
+      "category_id": 46,
+      "category_name": "Coffee",
+      "item_name": "Americano Coffee",
+      "description": "Americano Coffee, freshly made to order.",
+      "price": 110,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 111,
+      "restaurant_id": 10,
+      "category_id": 46,
+      "category_name": "Coffee",
+      "item_name": "Hot Chocolate",
+      "description": "Hot Chocolate, freshly made to order.",
+      "price": 150,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 112,
+      "restaurant_id": 10,
+      "category_id": 47,
+      "category_name": "Sandwiches",
+      "item_name": "Paneer Sandwich",
+      "description": "Paneer Sandwich, freshly made to order.",
+      "price": 170,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 113,
+      "restaurant_id": 10,
+      "category_id": 48,
+      "category_name": "Snacks",
+      "item_name": "Veg Puff",
+      "description": "Veg Puff, freshly made to order.",
+      "price": 45,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 114,
+      "restaurant_id": 10,
+      "category_id": 49,
+      "category_name": "Desserts",
+      "item_name": "Chocolate Brownie",
+      "description": "Chocolate Brownie, freshly made to order.",
+      "price": 130,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 115,
+      "restaurant_id": 10,
+      "category_id": 46,
+      "category_name": "Coffee",
+      "item_name": "Iced Tea",
+      "description": "Iced Tea, freshly made to order.",
+      "price": 100,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 116,
+      "restaurant_id": 11,
+      "category_id": 50,
+      "category_name": "Biryani",
+      "item_name": "Hyderabadi Chicken Biryani",
+      "description": "Hyderabadi Chicken Biryani, freshly made to order.",
+      "price": 280,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 117,
+      "restaurant_id": 11,
+      "category_id": 50,
+      "category_name": "Biryani",
+      "item_name": "Mutton Dum Biryani",
+      "description": "Mutton Dum Biryani, freshly made to order.",
+      "price": 380,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 118,
+      "restaurant_id": 11,
+      "category_id": 50,
+      "category_name": "Biryani",
+      "item_name": "Egg Biryani",
+      "description": "Egg Biryani, freshly made to order.",
+      "price": 200,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 119,
+      "restaurant_id": 11,
+      "category_id": 50,
+      "category_name": "Biryani",
+      "item_name": "Paneer Biryani",
+      "description": "Paneer Biryani, freshly made to order.",
+      "price": 240,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 120,
+      "restaurant_id": 11,
+      "category_id": 50,
+      "category_name": "Biryani",
+      "item_name": "Veg Biryani",
+      "description": "Veg Biryani, freshly made to order.",
+      "price": 190,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 121,
+      "restaurant_id": 11,
+      "category_id": 51,
+      "category_name": "Starters",
+      "item_name": "Chicken 65",
+      "description": "Chicken 65, freshly made to order.",
+      "price": 230,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 122,
+      "restaurant_id": 11,
+      "category_id": 52,
+      "category_name": "Sides",
+      "item_name": "Mirchi Ka Salan Curry",
+      "description": "Mirchi Ka Salan Curry, freshly made to order.",
+      "price": 80,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 123,
+      "restaurant_id": 11,
+      "category_id": 53,
+      "category_name": "Desserts",
+      "item_name": "Double Ka Meetha Cake",
+      "description": "Double Ka Meetha Cake, freshly made to order.",
+      "price": 100,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 124,
+      "restaurant_id": 12,
+      "category_id": 54,
+      "category_name": "Kebabs",
+      "item_name": "Chicken Seekh Kebab",
+      "description": "Chicken Seekh Kebab, freshly made to order.",
+      "price": 260,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 125,
+      "restaurant_id": 12,
+      "category_id": 54,
+      "category_name": "Kebabs",
+      "item_name": "Mutton Seekh Kebab",
+      "description": "Mutton Seekh Kebab, freshly made to order.",
+      "price": 340,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 126,
+      "restaurant_id": 12,
+      "category_id": 54,
+      "category_name": "Kebabs",
+      "item_name": "Tandoori Chicken Half",
+      "description": "Tandoori Chicken Half, freshly made to order.",
+      "price": 290,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 127,
+      "restaurant_id": 12,
+      "category_id": 54,
+      "category_name": "Kebabs",
+      "item_name": "Hara Bhara Kebab",
+      "description": "Hara Bhara Kebab, freshly made to order.",
+      "price": 180,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 128,
+      "restaurant_id": 12,
+      "category_id": 54,
+      "category_name": "Kebabs",
+      "item_name": "Paneer Tikka",
+      "description": "Paneer Tikka, freshly made to order.",
+      "price": 240,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 129,
+      "restaurant_id": 12,
+      "category_id": 55,
+      "category_name": "Breads",
+      "item_name": "Rumali Roti",
+      "description": "Rumali Roti, freshly made to order.",
+      "price": 30,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1600628422019-6c5c5e3f9f3d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 130,
+      "restaurant_id": 12,
+      "category_id": 56,
+      "category_name": "Rolls",
+      "item_name": "Chicken Roll",
+      "description": "Chicken Roll, freshly made to order.",
+      "price": 150,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 131,
+      "restaurant_id": 12,
+      "category_id": 56,
+      "category_name": "Rolls",
+      "item_name": "Paneer Roll",
+      "description": "Paneer Roll, freshly made to order.",
+      "price": 130,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 132,
+      "restaurant_id": 13,
+      "category_id": 57,
+      "category_name": "Meals",
+      "item_name": "Full Veg Thali",
+      "description": "Full Veg Thali, freshly made to order.",
+      "price": 160,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 133,
+      "restaurant_id": 13,
+      "category_id": 57,
+      "category_name": "Meals",
+      "item_name": "Mini Meal",
+      "description": "Mini Meal, freshly made to order.",
+      "price": 110,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 134,
+      "restaurant_id": 13,
+      "category_id": 58,
+      "category_name": "Rice",
+      "item_name": "Sambar Rice",
+      "description": "Sambar Rice, freshly made to order.",
+      "price": 90,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 135,
+      "restaurant_id": 13,
+      "category_id": 58,
+      "category_name": "Rice",
+      "item_name": "Curd Rice",
+      "description": "Curd Rice, freshly made to order.",
+      "price": 80,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 136,
+      "restaurant_id": 13,
+      "category_id": 58,
+      "category_name": "Rice",
+      "item_name": "Lemon Rice",
+      "description": "Lemon Rice, freshly made to order.",
+      "price": 80,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 137,
+      "restaurant_id": 13,
+      "category_id": 59,
+      "category_name": "Mains",
+      "item_name": "Tomato Pappu Curry",
+      "description": "Tomato Pappu Curry, freshly made to order.",
+      "price": 90,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 138,
+      "restaurant_id": 13,
+      "category_id": 60,
+      "category_name": "Desserts",
+      "item_name": "Payasam Bowl",
+      "description": "Payasam Bowl, freshly made to order.",
+      "price": 60,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 139,
+      "restaurant_id": 13,
+      "category_id": 61,
+      "category_name": "Drinks",
+      "item_name": "Buttermilk Lassi",
+      "description": "Buttermilk Lassi, freshly made to order.",
+      "price": 30,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 140,
+      "restaurant_id": 14,
+      "category_id": 62,
+      "category_name": "Momos",
+      "item_name": "Veg Steamed Momos",
+      "description": "Veg Steamed Momos, freshly made to order.",
+      "price": 110,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 141,
+      "restaurant_id": 14,
+      "category_id": 62,
+      "category_name": "Momos",
+      "item_name": "Chicken Steamed Momos",
+      "description": "Chicken Steamed Momos, freshly made to order.",
+      "price": 140,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 142,
+      "restaurant_id": 14,
+      "category_id": 62,
+      "category_name": "Momos",
+      "item_name": "Paneer Momos",
+      "description": "Paneer Momos, freshly made to order.",
+      "price": 150,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 143,
+      "restaurant_id": 14,
+      "category_id": 62,
+      "category_name": "Momos",
+      "item_name": "Veg Fried Momos",
+      "description": "Veg Fried Momos, freshly made to order.",
+      "price": 130,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 144,
+      "restaurant_id": 14,
+      "category_id": 62,
+      "category_name": "Momos",
+      "item_name": "Chicken Tandoori Momos",
+      "description": "Chicken Tandoori Momos, freshly made to order.",
+      "price": 180,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 145,
+      "restaurant_id": 14,
+      "category_id": 63,
+      "category_name": "Noodles",
+      "item_name": "Veg Thukpa Noodles",
+      "description": "Veg Thukpa Noodles, freshly made to order.",
+      "price": 160,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 146,
+      "restaurant_id": 14,
+      "category_id": 63,
+      "category_name": "Noodles",
+      "item_name": "Chicken Ramen",
+      "description": "Chicken Ramen, freshly made to order.",
+      "price": 220,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 147,
+      "restaurant_id": 14,
+      "category_id": 64,
+      "category_name": "Drinks",
+      "item_name": "Lemon Iced Tea",
+      "description": "Lemon Iced Tea, freshly made to order.",
+      "price": 90,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 148,
+      "restaurant_id": 15,
+      "category_id": 65,
+      "category_name": "Pasta",
+      "item_name": "Alfredo Pasta",
+      "description": "Alfredo Pasta, freshly made to order.",
+      "price": 240,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 149,
+      "restaurant_id": 15,
+      "category_id": 65,
+      "category_name": "Pasta",
+      "item_name": "Arrabiata Pasta",
+      "description": "Arrabiata Pasta, freshly made to order.",
+      "price": 220,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 150,
+      "restaurant_id": 15,
+      "category_id": 65,
+      "category_name": "Pasta",
+      "item_name": "Chicken Pesto Pasta",
+      "description": "Chicken Pesto Pasta, freshly made to order.",
+      "price": 290,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 151,
+      "restaurant_id": 15,
+      "category_id": 65,
+      "category_name": "Pasta",
+      "item_name": "Mac and Cheese Pasta",
+      "description": "Mac and Cheese Pasta, freshly made to order.",
+      "price": 230,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 152,
+      "restaurant_id": 15,
+      "category_id": 66,
+      "category_name": "Sides",
+      "item_name": "Garlic Bread",
+      "description": "Garlic Bread, freshly made to order.",
+      "price": 130,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 153,
+      "restaurant_id": 15,
+      "category_id": 67,
+      "category_name": "Salads",
+      "item_name": "Caprese Salad",
+      "description": "Caprese Salad, freshly made to order.",
+      "price": 200,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 154,
+      "restaurant_id": 15,
+      "category_id": 68,
+      "category_name": "Desserts",
+      "item_name": "Tiramisu Cake",
+      "description": "Tiramisu Cake, freshly made to order.",
+      "price": 190,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 155,
+      "restaurant_id": 15,
+      "category_id": 69,
+      "category_name": "Drinks",
+      "item_name": "Virgin Mojito",
+      "description": "Virgin Mojito, freshly made to order.",
+      "price": 120,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 156,
+      "restaurant_id": 16,
+      "category_id": 70,
+      "category_name": "Juices",
+      "item_name": "Watermelon Juice",
+      "description": "Watermelon Juice, freshly made to order.",
+      "price": 70,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 157,
+      "restaurant_id": 16,
+      "category_id": 70,
+      "category_name": "Juices",
+      "item_name": "Mosambi Juice",
+      "description": "Mosambi Juice, freshly made to order.",
+      "price": 80,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 158,
+      "restaurant_id": 16,
+      "category_id": 70,
+      "category_name": "Juices",
+      "item_name": "Pineapple Juice",
+      "description": "Pineapple Juice, freshly made to order.",
+      "price": 80,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 159,
+      "restaurant_id": 16,
+      "category_id": 71,
+      "category_name": "Shakes",
+      "item_name": "Banana Shake",
+      "description": "Banana Shake, freshly made to order.",
+      "price": 100,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 160,
+      "restaurant_id": 16,
+      "category_id": 71,
+      "category_name": "Shakes",
+      "item_name": "Chikoo Shake",
+      "description": "Chikoo Shake, freshly made to order.",
+      "price": 110,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 161,
+      "restaurant_id": 16,
+      "category_id": 72,
+      "category_name": "Smoothies",
+      "item_name": "Mango Smoothie",
+      "description": "Mango Smoothie, freshly made to order.",
+      "price": 150,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 162,
+      "restaurant_id": 16,
+      "category_id": 73,
+      "category_name": "Bowls",
+      "item_name": "Fruit Salad Bowl",
+      "description": "Fruit Salad Bowl, freshly made to order.",
+      "price": 130,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 163,
+      "restaurant_id": 16,
+      "category_id": 70,
+      "category_name": "Juices",
+      "item_name": "Fresh Lime Soda",
+      "description": "Fresh Lime Soda, freshly made to order.",
+      "price": 60,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 164,
+      "restaurant_id": 17,
+      "category_id": 74,
+      "category_name": "Rolls",
+      "item_name": "Egg Roll",
+      "description": "Egg Roll, freshly made to order.",
+      "price": 90,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 165,
+      "restaurant_id": 17,
+      "category_id": 74,
+      "category_name": "Rolls",
+      "item_name": "Chicken Kathi Roll",
+      "description": "Chicken Kathi Roll, freshly made to order.",
+      "price": 160,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 166,
+      "restaurant_id": 17,
+      "category_id": 74,
+      "category_name": "Rolls",
+      "item_name": "Mutton Kathi Roll",
+      "description": "Mutton Kathi Roll, freshly made to order.",
+      "price": 210,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 167,
+      "restaurant_id": 17,
+      "category_id": 74,
+      "category_name": "Rolls",
+      "item_name": "Paneer Kathi Roll",
+      "description": "Paneer Kathi Roll, freshly made to order.",
+      "price": 140,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 168,
+      "restaurant_id": 17,
+      "category_id": 74,
+      "category_name": "Rolls",
+      "item_name": "Aloo Roll",
+      "description": "Aloo Roll, freshly made to order.",
+      "price": 80,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 169,
+      "restaurant_id": 17,
+      "category_id": 75,
+      "category_name": "Wraps",
+      "item_name": "Cheese Corn Wrap",
+      "description": "Cheese Corn Wrap, freshly made to order.",
+      "price": 130,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 170,
+      "restaurant_id": 17,
+      "category_id": 76,
+      "category_name": "Sides",
+      "item_name": "Peri Peri Fries",
+      "description": "Peri Peri Fries, freshly made to order.",
+      "price": 120,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 171,
+      "restaurant_id": 17,
+      "category_id": 77,
+      "category_name": "Drinks",
+      "item_name": "Masala Soda",
+      "description": "Masala Soda, freshly made to order.",
+      "price": 50,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 172,
+      "restaurant_id": 18,
+      "category_id": 78,
+      "category_name": "Mains",
+      "item_name": "Chole Kulcha",
+      "description": "Chole Kulcha, freshly made to order.",
+      "price": 150,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1600628422019-6c5c5e3f9f3d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 173,
+      "restaurant_id": 18,
+      "category_id": 78,
+      "category_name": "Mains",
+      "item_name": "Rajma Meal",
+      "description": "Rajma Meal, freshly made to order.",
+      "price": 160,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 174,
+      "restaurant_id": 18,
+      "category_id": 78,
+      "category_name": "Mains",
+      "item_name": "Sarson Paneer Curry",
+      "description": "Sarson Paneer Curry, freshly made to order.",
+      "price": 230,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 175,
+      "restaurant_id": 18,
+      "category_id": 78,
+      "category_name": "Mains",
+      "item_name": "Dal Tadka",
+      "description": "Dal Tadka, freshly made to order.",
+      "price": 160,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 176,
+      "restaurant_id": 18,
+      "category_id": 79,
+      "category_name": "Breads",
+      "item_name": "Amritsari Kulcha",
+      "description": "Amritsari Kulcha, freshly made to order.",
+      "price": 100,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1600628422019-6c5c5e3f9f3d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 177,
+      "restaurant_id": 18,
+      "category_id": 79,
+      "category_name": "Breads",
+      "item_name": "Butter Naan",
+      "description": "Butter Naan, freshly made to order.",
+      "price": 50,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1600628422019-6c5c5e3f9f3d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 178,
+      "restaurant_id": 18,
+      "category_id": 78,
+      "category_name": "Mains",
+      "item_name": "Butter Chicken",
+      "description": "Butter Chicken, freshly made to order.",
+      "price": 290,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 179,
+      "restaurant_id": 18,
+      "category_id": 80,
+      "category_name": "Drinks",
+      "item_name": "Sweet Lassi",
+      "description": "Sweet Lassi, freshly made to order.",
+      "price": 80,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 180,
+      "restaurant_id": 19,
+      "category_id": 81,
+      "category_name": "Meals",
+      "item_name": "Fish Curry Meal",
+      "description": "Fish Curry Meal, freshly made to order.",
+      "price": 260,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 181,
+      "restaurant_id": 19,
+      "category_id": 82,
+      "category_name": "Biryani",
+      "item_name": "Prawn Biryani",
+      "description": "Prawn Biryani, freshly made to order.",
+      "price": 340,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 182,
+      "restaurant_id": 19,
+      "category_id": 83,
+      "category_name": "Starters",
+      "item_name": "Fish Fry",
+      "description": "Fish Fry, freshly made to order.",
+      "price": 250,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 183,
+      "restaurant_id": 19,
+      "category_id": 83,
+      "category_name": "Starters",
+      "item_name": "Chilli Prawns",
+      "description": "Chilli Prawns, freshly made to order.",
+      "price": 310,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 184,
+      "restaurant_id": 19,
+      "category_id": 83,
+      "category_name": "Starters",
+      "item_name": "Fish Tikka",
+      "description": "Fish Tikka, freshly made to order.",
+      "price": 290,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 185,
+      "restaurant_id": 19,
+      "category_id": 84,
+      "category_name": "Rice",
+      "item_name": "Veg Fried Rice",
+      "description": "Veg Fried Rice, freshly made to order.",
+      "price": 160,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 186,
+      "restaurant_id": 19,
+      "category_id": 81,
+      "category_name": "Meals",
+      "item_name": "Veg Curry Meal",
+      "description": "Veg Curry Meal, freshly made to order.",
+      "price": 150,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 187,
+      "restaurant_id": 19,
+      "category_id": 85,
+      "category_name": "Drinks",
+      "item_name": "Lime Soda",
+      "description": "Lime Soda, freshly made to order.",
+      "price": 60,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 188,
+      "restaurant_id": 20,
+      "category_id": 86,
+      "category_name": "Chaat",
+      "item_name": "Pani Puri",
+      "description": "Pani Puri, freshly made to order.",
+      "price": 50,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 189,
+      "restaurant_id": 20,
+      "category_id": 86,
+      "category_name": "Chaat",
+      "item_name": "Bhel Puri",
+      "description": "Bhel Puri, freshly made to order.",
+      "price": 60,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 190,
+      "restaurant_id": 20,
+      "category_id": 86,
+      "category_name": "Chaat",
+      "item_name": "Dahi Puri",
+      "description": "Dahi Puri, freshly made to order.",
+      "price": 80,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 191,
+      "restaurant_id": 20,
+      "category_id": 86,
+      "category_name": "Chaat",
+      "item_name": "Samosa Chaat",
+      "description": "Samosa Chaat, freshly made to order.",
+      "price": 90,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 192,
+      "restaurant_id": 20,
+      "category_id": 87,
+      "category_name": "Mains",
+      "item_name": "Pav Bhaji Meal",
+      "description": "Pav Bhaji Meal, freshly made to order.",
+      "price": 130,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 193,
+      "restaurant_id": 20,
+      "category_id": 88,
+      "category_name": "Snacks",
+      "item_name": "Vada Pav Sandwich",
+      "description": "Vada Pav Sandwich, freshly made to order.",
+      "price": 50,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 194,
+      "restaurant_id": 20,
+      "category_id": 88,
+      "category_name": "Snacks",
+      "item_name": "Onion Pakora",
+      "description": "Onion Pakora, freshly made to order.",
+      "price": 80,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 195,
+      "restaurant_id": 20,
+      "category_id": 89,
+      "category_name": "Drinks",
+      "item_name": "Cutting Chai",
+      "description": "Cutting Chai, freshly made to order.",
+      "price": 20,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 196,
+      "restaurant_id": 21,
+      "category_id": 90,
+      "category_name": "Cakes",
+      "item_name": "Black Forest Cake Slice",
+      "description": "Black Forest Cake Slice, freshly made to order.",
+      "price": 120,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 197,
+      "restaurant_id": 21,
+      "category_id": 90,
+      "category_name": "Cakes",
+      "item_name": "Butterscotch Cake Slice",
+      "description": "Butterscotch Cake Slice, freshly made to order.",
+      "price": 110,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 198,
+      "restaurant_id": 21,
+      "category_id": 90,
+      "category_name": "Cakes",
+      "item_name": "Mango Cheesecake",
+      "description": "Mango Cheesecake, freshly made to order.",
+      "price": 200,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 199,
+      "restaurant_id": 21,
+      "category_id": 91,
+      "category_name": "Bakes",
+      "item_name": "Chocolate Brownie",
+      "description": "Chocolate Brownie, freshly made to order.",
+      "price": 140,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 200,
+      "restaurant_id": 21,
+      "category_id": 91,
+      "category_name": "Bakes",
+      "item_name": "Veg Puff",
+      "description": "Veg Puff, freshly made to order.",
+      "price": 40,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 201,
+      "restaurant_id": 21,
+      "category_id": 91,
+      "category_name": "Bakes",
+      "item_name": "Egg Puff",
+      "description": "Egg Puff, freshly made to order.",
+      "price": 50,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 202,
+      "restaurant_id": 21,
+      "category_id": 92,
+      "category_name": "Drinks",
+      "item_name": "Cold Coffee",
+      "description": "Cold Coffee, freshly made to order.",
+      "price": 130,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 203,
+      "restaurant_id": 21,
+      "category_id": 93,
+      "category_name": "Waffles",
+      "item_name": "Blueberry Waffle",
+      "description": "Blueberry Waffle, freshly made to order.",
+      "price": 180,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 204,
+      "restaurant_id": 22,
+      "category_id": 94,
+      "category_name": "Mains",
+      "item_name": "Chicken Korma Curry",
+      "description": "Chicken Korma Curry, freshly made to order.",
+      "price": 300,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 205,
+      "restaurant_id": 22,
+      "category_id": 94,
+      "category_name": "Mains",
+      "item_name": "Mutton Rogan Josh Curry",
+      "description": "Mutton Rogan Josh Curry, freshly made to order.",
+      "price": 380,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 206,
+      "restaurant_id": 22,
+      "category_id": 94,
+      "category_name": "Mains",
+      "item_name": "Shahi Paneer",
+      "description": "Shahi Paneer, freshly made to order.",
+      "price": 250,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 207,
+      "restaurant_id": 22,
+      "category_id": 95,
+      "category_name": "Starters",
+      "item_name": "Chicken Tikka",
+      "description": "Chicken Tikka, freshly made to order.",
+      "price": 290,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 208,
+      "restaurant_id": 22,
+      "category_id": 95,
+      "category_name": "Starters",
+      "item_name": "Veg Seekh Kebab",
+      "description": "Veg Seekh Kebab, freshly made to order.",
+      "price": 200,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 209,
+      "restaurant_id": 22,
+      "category_id": 96,
+      "category_name": "Breads",
+      "item_name": "Garlic Naan",
+      "description": "Garlic Naan, freshly made to order.",
+      "price": 70,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1600628422019-6c5c5e3f9f3d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 210,
+      "restaurant_id": 22,
+      "category_id": 97,
+      "category_name": "Rice",
+      "item_name": "Kashmiri Pulao",
+      "description": "Kashmiri Pulao, freshly made to order.",
+      "price": 180,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 211,
+      "restaurant_id": 22,
+      "category_id": 98,
+      "category_name": "Desserts",
+      "item_name": "Kulfi",
+      "description": "Kulfi, freshly made to order.",
+      "price": 90,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 212,
+      "restaurant_id": 23,
+      "category_id": 99,
+      "category_name": "Salads",
+      "item_name": "Quinoa Salad",
+      "description": "Quinoa Salad, freshly made to order.",
+      "price": 220,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 213,
+      "restaurant_id": 23,
+      "category_id": 100,
+      "category_name": "Bowls",
+      "item_name": "Chicken Protein Bowl",
+      "description": "Chicken Protein Bowl, freshly made to order.",
+      "price": 280,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 214,
+      "restaurant_id": 23,
+      "category_id": 100,
+      "category_name": "Bowls",
+      "item_name": "Tofu Stir Fry Bowl",
+      "description": "Tofu Stir Fry Bowl, freshly made to order.",
+      "price": 240,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 215,
+      "restaurant_id": 23,
+      "category_id": 100,
+      "category_name": "Bowls",
+      "item_name": "Fruit Yogurt Bowl",
+      "description": "Fruit Yogurt Bowl, freshly made to order.",
+      "price": 160,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 216,
+      "restaurant_id": 23,
+      "category_id": 101,
+      "category_name": "Sandwiches",
+      "item_name": "Veg Club Sandwich",
+      "description": "Veg Club Sandwich, freshly made to order.",
+      "price": 170,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 217,
+      "restaurant_id": 23,
+      "category_id": 101,
+      "category_name": "Sandwiches",
+      "item_name": "Egg White Sandwich",
+      "description": "Egg White Sandwich, freshly made to order.",
+      "price": 160,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 218,
+      "restaurant_id": 23,
+      "category_id": 102,
+      "category_name": "Drinks",
+      "item_name": "Green Smoothie",
+      "description": "Green Smoothie, freshly made to order.",
+      "price": 150,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 219,
+      "restaurant_id": 23,
+      "category_id": 102,
+      "category_name": "Drinks",
+      "item_name": "Tender Coconut Juice",
+      "description": "Tender Coconut Juice, freshly made to order.",
+      "price": 80,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 220,
+      "restaurant_id": 24,
+      "category_id": 103,
+      "category_name": "Noodles",
+      "item_name": "Veg Schezwan Noodles",
+      "description": "Veg Schezwan Noodles, freshly made to order.",
+      "price": 170,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 221,
+      "restaurant_id": 24,
+      "category_id": 103,
+      "category_name": "Noodles",
+      "item_name": "Chicken Chow Mein",
+      "description": "Chicken Chow Mein, freshly made to order.",
+      "price": 210,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 222,
+      "restaurant_id": 24,
+      "category_id": 103,
+      "category_name": "Noodles",
+      "item_name": "Egg Noodles",
+      "description": "Egg Noodles, freshly made to order.",
+      "price": 180,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 223,
+      "restaurant_id": 24,
+      "category_id": 104,
+      "category_name": "Rice",
+      "item_name": "Paneer Fried Rice",
+      "description": "Paneer Fried Rice, freshly made to order.",
+      "price": 200,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 224,
+      "restaurant_id": 24,
+      "category_id": 104,
+      "category_name": "Rice",
+      "item_name": "Chicken Fried Rice",
+      "description": "Chicken Fried Rice, freshly made to order.",
+      "price": 210,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 225,
+      "restaurant_id": 24,
+      "category_id": 105,
+      "category_name": "Starters",
+      "item_name": "Gobi Manchurian",
+      "description": "Gobi Manchurian, freshly made to order.",
+      "price": 160,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 226,
+      "restaurant_id": 24,
+      "category_id": 105,
+      "category_name": "Starters",
+      "item_name": "Chilli Chicken",
+      "description": "Chilli Chicken, freshly made to order.",
+      "price": 240,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 227,
+      "restaurant_id": 24,
+      "category_id": 106,
+      "category_name": "Drinks",
+      "item_name": "Lemon Iced Tea",
+      "description": "Lemon Iced Tea, freshly made to order.",
+      "price": 90,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 228,
+      "restaurant_id": 25,
+      "category_id": 107,
+      "category_name": "Tiffin",
+      "item_name": "Ghee Idli",
+      "description": "Ghee Idli, freshly made to order.",
+      "price": 90,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 229,
+      "restaurant_id": 25,
+      "category_id": 107,
+      "category_name": "Tiffin",
+      "item_name": "Masala Vada",
+      "description": "Masala Vada, freshly made to order.",
+      "price": 70,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 230,
+      "restaurant_id": 25,
+      "category_id": 107,
+      "category_name": "Tiffin",
+      "item_name": "Rava Upma",
+      "description": "Rava Upma, freshly made to order.",
+      "price": 70,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 231,
+      "restaurant_id": 25,
+      "category_id": 108,
+      "category_name": "Dosa",
+      "item_name": "Rava Dosa",
+      "description": "Rava Dosa, freshly made to order.",
+      "price": 120,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 232,
+      "restaurant_id": 25,
+      "category_id": 108,
+      "category_name": "Dosa",
+      "item_name": "Paneer Dosa",
+      "description": "Paneer Dosa, freshly made to order.",
+      "price": 150,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 233,
+      "restaurant_id": 25,
+      "category_id": 108,
+      "category_name": "Dosa",
+      "item_name": "Chicken Keema Dosa",
+      "description": "Chicken Keema Dosa, freshly made to order.",
+      "price": 180,
+      "is_veg": "N",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 234,
+      "restaurant_id": 25,
+      "category_id": 109,
+      "category_name": "Drinks",
+      "item_name": "Filter Coffee",
+      "description": "Filter Coffee, freshly made to order.",
+      "price": 35,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    },
+    {
+      "item_id": 235,
+      "restaurant_id": 25,
+      "category_id": 109,
+      "category_name": "Drinks",
+      "item_name": "Badam Shake",
+      "description": "Badam Shake, freshly made to order.",
+      "price": 90,
+      "is_veg": "Y",
+      "is_available": "Y",
+      "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+      "quantity_on_hand": 30
+    }
+  ],
+  "orders": [
+    {
+      "order_id": 1797415189924,
+      "user_id": 2,
+      "customer_name": "FoodFlow Demo Customer",
+      "restaurant_id": 11,
+      "restaurant_name": "Paradise Biryani Point",
+      "restaurant_location": {
+        "lat": 15.839551,
+        "lng": 78.040887
+      },
+      "items": [
+        {
+          "item_id": 116,
+          "item_name": "Hyderabadi Chicken Biryani",
+          "price": 280,
+          "is_veg": "N",
+          "quantity": 1
+        }
+      ],
+      "bill": {
+        "item_total": 280,
+        "discount": 0,
+        "coupon_code": "",
+        "coupon_error": "",
+        "packaging": 5,
+        "delivery_fee": 110,
+        "delivery_waived": 0,
+        "platform_fee": 10,
+        "handling_fee": 7,
+        "small_order_fee": 0,
+        "gst_food": 14.25,
+        "gst_service": 22.86,
+        "tip": 0,
+        "round_off": -0.11,
+        "total": 449,
+        "distance_km": 11.8,
+        "settlement": {
+          "commission": 56,
+          "commission_gst": 10.08,
+          "restaurant_payout": 218.92,
+          "rider_earning": 107.6
+        }
+      },
+      "address": "Kurnool, Andhra Pradesh",
+      "location": {
+        "lat": 15.758188118847313,
+        "lng": 78.0402076224613
+      },
+      "route_drop": [
+        [
+          15.839551,
+          78.040887
+        ],
+        [
+          15.839389,
+          78.040886
+        ],
+        [
+          15.839391,
+          78.040473
+        ],
+        [
+          15.838807,
+          78.040616
+        ],
+        [
+          15.838511,
+          78.040711
+        ],
+        [
+          15.83849,
+          78.040731
+        ],
+        [
+          15.838464,
+          78.040744
+        ],
+        [
+          15.838436,
+          78.040747
+        ],
+        [
+          15.838408,
+          78.04074
+        ],
+        [
+          15.838202,
+          78.040843
+        ],
+        [
+          15.83763,
+          78.041023
+        ],
+        [
+          15.83711,
+          78.041153
+        ],
+        [
+          15.836581,
+          78.04128
+        ],
+        [
+          15.836102,
+          78.041393
+        ],
+        [
+          15.835627,
+          78.041517
+        ],
+        [
+          15.835154,
+          78.041627
+        ],
+        [
+          15.834958,
+          78.041667
+        ],
+        [
+          15.834671,
+          78.041749
+        ],
+        [
+          15.834401,
+          78.041794
+        ],
+        [
+          15.834304,
+          78.041802
+        ],
+        [
+          15.833739,
+          78.041985
+        ],
+        [
+          15.833301,
+          78.042316
+        ],
+        [
+          15.832639,
+          78.042949
+        ],
+        [
+          15.832599,
+          78.042985
+        ],
+        [
+          15.832533,
+          78.042971
+        ],
+        [
+          15.832153,
+          78.04448
+        ],
+        [
+          15.832084,
+          78.044754
+        ],
+        [
+          15.832043,
+          78.044851
+        ],
+        [
+          15.831992,
+          78.044987
+        ],
+        [
+          15.832002,
+          78.045034
+        ],
+        [
+          15.831998,
+          78.045083
+        ],
+        [
+          15.83198,
+          78.045127
+        ],
+        [
+          15.831949,
+          78.045164
+        ],
+        [
+          15.831909,
+          78.045189
+        ],
+        [
+          15.831863,
+          78.045199
+        ],
+        [
+          15.831817,
+          78.045195
+        ],
+        [
+          15.831774,
+          78.045175
+        ],
+        [
+          15.831739,
+          78.045143
+        ],
+        [
+          15.831716,
+          78.045101
+        ],
+        [
+          15.831706,
+          78.045049
+        ],
+        [
+          15.831713,
+          78.044996
+        ],
+        [
+          15.831463,
+          78.044843
+        ],
+        [
+          15.830807,
+          78.044517
+        ],
+        [
+          15.830347,
+          78.044323
+        ],
+        [
+          15.830006,
+          78.044219
+        ],
+        [
+          15.829784,
+          78.044142
+        ],
+        [
+          15.829634,
+          78.044116
+        ],
+        [
+          15.829529,
+          78.044116
+        ],
+        [
+          15.82947,
+          78.044097
+        ],
+        [
+          15.829421,
+          78.04403
+        ],
+        [
+          15.829405,
+          78.043963
+        ],
+        [
+          15.829399,
+          78.043887
+        ],
+        [
+          15.8295,
+          78.043583
+        ],
+        [
+          15.829581,
+          78.043233
+        ],
+        [
+          15.829614,
+          78.042879
+        ],
+        [
+          15.829614,
+          78.042568
+        ],
+        [
+          15.829561,
+          78.041871
+        ],
+        [
+          15.829517,
+          78.041492
+        ],
+        [
+          15.829408,
+          78.040837
+        ],
+        [
+          15.82939,
+          78.040769
+        ],
+        [
+          15.829138,
+          78.039846
+        ],
+        [
+          15.829104,
+          78.039761
+        ],
+        [
+          15.82883,
+          78.038953
+        ],
+        [
+          15.828818,
+          78.038919
+        ],
+        [
+          15.82866,
+          78.03875
+        ],
+        [
+          15.82855,
+          78.038655
+        ],
+        [
+          15.828492,
+          78.038622
+        ],
+        [
+          15.82846,
+          78.03861
+        ],
+        [
+          15.828328,
+          78.038561
+        ],
+        [
+          15.827655,
+          78.038821
+        ],
+        [
+          15.827016,
+          78.039068
+        ],
+        [
+          15.825185,
+          78.039781
+        ],
+        [
+          15.82484,
+          78.039892
+        ],
+        [
+          15.824617,
+          78.039925
+        ],
+        [
+          15.824523,
+          78.039939
+        ],
+        [
+          15.824002,
+          78.039993
+        ],
+        [
+          15.823082,
+          78.04021
+        ],
+        [
+          15.822559,
+          78.040326
+        ],
+        [
+          15.822412,
+          78.040357
+        ],
+        [
+          15.822212,
+          78.040401
+        ],
+        [
+          15.822066,
+          78.040412
+        ],
+        [
+          15.821378,
+          78.040399
+        ],
+        [
+          15.820745,
+          78.040399
+        ],
+        [
+          15.820363,
+          78.0404
+        ],
+        [
+          15.819762,
+          78.040378
+        ],
+        [
+          15.819265,
+          78.040366
+        ],
+        [
+          15.819025,
+          78.040359
+        ],
+        [
+          15.818412,
+          78.040356
+        ],
+        [
+          15.818169,
+          78.040373
+        ],
+        [
+          15.818119,
+          78.04041
+        ],
+        [
+          15.818064,
+          78.040437
+        ],
+        [
+          15.818013,
+          78.04045
+        ],
+        [
+          15.817902,
+          78.040454
+        ],
+        [
+          15.817812,
+          78.040422
+        ],
+        [
+          15.817779,
+          78.04041
+        ],
+        [
+          15.81766,
+          78.040428
+        ],
+        [
+          15.817377,
+          78.040492
+        ],
+        [
+          15.817045,
+          78.040607
+        ],
+        [
+          15.816388,
+          78.040837
+        ],
+        [
+          15.816314,
+          78.040861
+        ],
+        [
+          15.815942,
+          78.040954
+        ],
+        [
+          15.815705,
+          78.040987
+        ],
+        [
+          15.815475,
+          78.040994
+        ],
+        [
+          15.81529,
+          78.041
+        ],
+        [
+          15.814957,
+          78.040932
+        ],
+        [
+          15.81473,
+          78.040874
+        ],
+        [
+          15.814666,
+          78.040858
+        ],
+        [
+          15.81461,
+          78.040844
+        ],
+        [
+          15.814167,
+          78.040718
+        ],
+        [
+          15.813782,
+          78.04065
+        ],
+        [
+          15.813254,
+          78.040587
+        ],
+        [
+          15.812914,
+          78.040544
+        ],
+        [
+          15.812707,
+          78.040527
+        ],
+        [
+          15.812428,
+          78.0405
+        ],
+        [
+          15.81239,
+          78.040539
+        ],
+        [
+          15.812335,
+          78.040548
+        ],
+        [
+          15.81227,
+          78.04055
+        ],
+        [
+          15.812155,
+          78.040512
+        ],
+        [
+          15.812098,
+          78.040434
+        ],
+        [
+          15.812065,
+          78.040354
+        ],
+        [
+          15.812003,
+          78.040281
+        ],
+        [
+          15.811969,
+          78.040246
+        ],
+        [
+          15.811804,
+          78.040144
+        ],
+        [
+          15.811458,
+          78.040018
+        ],
+        [
+          15.810792,
+          78.03982
+        ],
+        [
+          15.810586,
+          78.039761
+        ],
+        [
+          15.810368,
+          78.039721
+        ],
+        [
+          15.810175,
+          78.039723
+        ],
+        [
+          15.809871,
+          78.039742
+        ],
+        [
+          15.809529,
+          78.039768
+        ],
+        [
+          15.809098,
+          78.039839
+        ],
+        [
+          15.808676,
+          78.039909
+        ],
+        [
+          15.808634,
+          78.039954
+        ],
+        [
+          15.808033,
+          78.040029
+        ],
+        [
+          15.807255,
+          78.04001
+        ],
+        [
+          15.806562,
+          78.039896
+        ],
+        [
+          15.8053,
+          78.039693
+        ],
+        [
+          15.805194,
+          78.039963
+        ],
+        [
+          15.805102,
+          78.040193
+        ],
+        [
+          15.804635,
+          78.03996
+        ],
+        [
+          15.804205,
+          78.039746
+        ],
+        [
+          15.803629,
+          78.039458
+        ],
+        [
+          15.802791,
+          78.03899
+        ],
+        [
+          15.802774,
+          78.039008
+        ],
+        [
+          15.802753,
+          78.039018
+        ],
+        [
+          15.802729,
+          78.039021
+        ],
+        [
+          15.802706,
+          78.039015
+        ],
+        [
+          15.802687,
+          78.039002
+        ],
+        [
+          15.802672,
+          78.038982
+        ],
+        [
+          15.802665,
+          78.038959
+        ],
+        [
+          15.802665,
+          78.038934
+        ],
+        [
+          15.800307,
+          78.037748
+        ],
+        [
+          15.799797,
+          78.037477
+        ],
+        [
+          15.799369,
+          78.03722
+        ],
+        [
+          15.799222,
+          78.037224
+        ],
+        [
+          15.798624,
+          78.03719
+        ],
+        [
+          15.79787,
+          78.03722
+        ],
+        [
+          15.796845,
+          78.037294
+        ],
+        [
+          15.796558,
+          78.037312
+        ],
+        [
+          15.79638,
+          78.037323
+        ],
+        [
+          15.796262,
+          78.037311
+        ],
+        [
+          15.795854,
+          78.037269
+        ],
+        [
+          15.795477,
+          78.037234
+        ],
+        [
+          15.794984,
+          78.037188
+        ],
+        [
+          15.79459,
+          78.037141
+        ],
+        [
+          15.794383,
+          78.037104
+        ],
+        [
+          15.793949,
+          78.037032
+        ],
+        [
+          15.79302,
+          78.036889
+        ],
+        [
+          15.792611,
+          78.036851
+        ],
+        [
+          15.792156,
+          78.036782
+        ],
+        [
+          15.791755,
+          78.036715
+        ],
+        [
+          15.791499,
+          78.036672
+        ],
+        [
+          15.791143,
+          78.036612
+        ],
+        [
+          15.789735,
+          78.036377
+        ],
+        [
+          15.788235,
+          78.036178
+        ],
+        [
+          15.787577,
+          78.036134
+        ],
+        [
+          15.786433,
+          78.036306
+        ],
+        [
+          15.786273,
+          78.036355
+        ],
+        [
+          15.786226,
+          78.036414
+        ],
+        [
+          15.786151,
+          78.036567
+        ],
+        [
+          15.785853,
+          78.037387
+        ],
+        [
+          15.785788,
+          78.037512
+        ],
+        [
+          15.785735,
+          78.037524
+        ],
+        [
+          15.785569,
+          78.037486
+        ],
+        [
+          15.78395,
+          78.036798
+        ],
+        [
+          15.783716,
+          78.036787
+        ],
+        [
+          15.782567,
+          78.036972
+        ],
+        [
+          15.782131,
+          78.037026
+        ],
+        [
+          15.781599,
+          78.036994
+        ],
+        [
+          15.779751,
+          78.036857
+        ],
+        [
+          15.778785,
+          78.036723
+        ],
+        [
+          15.7782,
+          78.036641
+        ],
+        [
+          15.777041,
+          78.036547
+        ],
+        [
+          15.776901,
+          78.036517
+        ],
+        [
+          15.776114,
+          78.036347
+        ],
+        [
+          15.775207,
+          78.036082
+        ],
+        [
+          15.774634,
+          78.035905
+        ],
+        [
+          15.773964,
+          78.035693
+        ],
+        [
+          15.773783,
+          78.035669
+        ],
+        [
+          15.773662,
+          78.035901
+        ],
+        [
+          15.773254,
+          78.036647
+        ],
+        [
+          15.773315,
+          78.037459
+        ],
+        [
+          15.77333,
+          78.037646
+        ],
+        [
+          15.773335,
+          78.037714
+        ],
+        [
+          15.773355,
+          78.0381
+        ],
+        [
+          15.773355,
+          78.038283
+        ],
+        [
+          15.773355,
+          78.038422
+        ],
+        [
+          15.773268,
+          78.038696
+        ],
+        [
+          15.773231,
+          78.038808
+        ],
+        [
+          15.772984,
+          78.039023
+        ],
+        [
+          15.772736,
+          78.039323
+        ],
+        [
+          15.772488,
+          78.039645
+        ],
+        [
+          15.772302,
+          78.039967
+        ],
+        [
+          15.7719,
+          78.039807
+        ],
+        [
+          15.771913,
+          78.040199
+        ],
+        [
+          15.7719,
+          78.040359
+        ],
+        [
+          15.771818,
+          78.040557
+        ],
+        [
+          15.771441,
+          78.041201
+        ],
+        [
+          15.771299,
+          78.041448
+        ],
+        [
+          15.771125,
+          78.041749
+        ],
+        [
+          15.771055,
+          78.0419
+        ],
+        [
+          15.771012,
+          78.041991
+        ],
+        [
+          15.770812,
+          78.042657
+        ],
+        [
+          15.770781,
+          78.042758
+        ],
+        [
+          15.770516,
+          78.043622
+        ],
+        [
+          15.770444,
+          78.043874
+        ],
+        [
+          15.770374,
+          78.044122
+        ],
+        [
+          15.770307,
+          78.044492
+        ],
+        [
+          15.770291,
+          78.044583
+        ],
+        [
+          15.770275,
+          78.044784
+        ],
+        [
+          15.770293,
+          78.044918
+        ],
+        [
+          15.770303,
+          78.044995
+        ],
+        [
+          15.770353,
+          78.045305
+        ],
+        [
+          15.770389,
+          78.045526
+        ],
+        [
+          15.770335,
+          78.045664
+        ],
+        [
+          15.770124,
+          78.045891
+        ],
+        [
+          15.769875,
+          78.046195
+        ],
+        [
+          15.769786,
+          78.046382
+        ],
+        [
+          15.769738,
+          78.046524
+        ],
+        [
+          15.768457,
+          78.04646
+        ],
+        [
+          15.767865,
+          78.046417
+        ],
+        [
+          15.76719,
+          78.046396
+        ],
+        [
+          15.765763,
+          78.046324
+        ],
+        [
+          15.765763,
+          78.046896
+        ],
+        [
+          15.76577,
+          78.047019
+        ],
+        [
+          15.76581,
+          78.047689
+        ],
+        [
+          15.765858,
+          78.048481
+        ],
+        [
+          15.765863,
+          78.049201
+        ],
+        [
+          15.765865,
+          78.049583
+        ],
+        [
+          15.765682,
+          78.049528
+        ],
+        [
+          15.765544,
+          78.04954
+        ],
+        [
+          15.764471,
+          78.049278
+        ],
+        [
+          15.763609,
+          78.049001
+        ],
+        [
+          15.763443,
+          78.048918
+        ],
+        [
+          15.763248,
+          78.048803
+        ],
+        [
+          15.763169,
+          78.048731
+        ],
+        [
+          15.762964,
+          78.048543
+        ],
+        [
+          15.762819,
+          78.048342
+        ],
+        [
+          15.762695,
+          78.048138
+        ],
+        [
+          15.762584,
+          78.047875
+        ],
+        [
+          15.762481,
+          78.047609
+        ],
+        [
+          15.762445,
+          78.047462
+        ],
+        [
+          15.762447,
+          78.047389
+        ],
+        [
+          15.762473,
+          78.047336
+        ],
+        [
+          15.762517,
+          78.047274
+        ],
+        [
+          15.76269,
+          78.047153
+        ],
+        [
+          15.762762,
+          78.047124
+        ],
+        [
+          15.763002,
+          78.046858
+        ],
+        [
+          15.763054,
+          78.046799
+        ],
+        [
+          15.763088,
+          78.046759
+        ],
+        [
+          15.763124,
+          78.046705
+        ],
+        [
+          15.763137,
+          78.046606
+        ],
+        [
+          15.76308,
+          78.046496
+        ],
+        [
+          15.762888,
+          78.046163
+        ],
+        [
+          15.762647,
+          78.045863
+        ],
+        [
+          15.762588,
+          78.045718
+        ],
+        [
+          15.762578,
+          78.045544
+        ],
+        [
+          15.762586,
+          78.045437
+        ],
+        [
+          15.762607,
+          78.04527
+        ],
+        [
+          15.762614,
+          78.045066
+        ],
+        [
+          15.762593,
+          78.044803
+        ],
+        [
+          15.762547,
+          78.044195
+        ],
+        [
+          15.762511,
+          78.043827
+        ],
+        [
+          15.762485,
+          78.043358
+        ],
+        [
+          15.762469,
+          78.043068
+        ],
+        [
+          15.762448,
+          78.042749
+        ],
+        [
+          15.762399,
+          78.04239
+        ],
+        [
+          15.762373,
+          78.042115
+        ],
+        [
+          15.762333,
+          78.041679
+        ],
+        [
+          15.762294,
+          78.041306
+        ],
+        [
+          15.762247,
+          78.040767
+        ],
+        [
+          15.762234,
+          78.040472
+        ],
+        [
+          15.762236,
+          78.040252
+        ],
+        [
+          15.76211,
+          78.040091
+        ],
+        [
+          15.762056,
+          78.04004
+        ],
+        [
+          15.761976,
+          78.039844
+        ],
+        [
+          15.761799,
+          78.03944
+        ],
+        [
+          15.761676,
+          78.039259
+        ],
+        [
+          15.76157,
+          78.039131
+        ],
+        [
+          15.761637,
+          78.03895
+        ],
+        [
+          15.761764,
+          78.038605
+        ],
+        [
+          15.761843,
+          78.038385
+        ],
+        [
+          15.761893,
+          78.038246
+        ],
+        [
+          15.761984,
+          78.038021
+        ],
+        [
+          15.76201,
+          78.037897
+        ],
+        [
+          15.761963,
+          78.037802
+        ],
+        [
+          15.761821,
+          78.037735
+        ],
+        [
+          15.761699,
+          78.037681
+        ],
+        [
+          15.761165,
+          78.037442
+        ],
+        [
+          15.760918,
+          78.037332
+        ],
+        [
+          15.760706,
+          78.037279
+        ],
+        [
+          15.760605,
+          78.03729
+        ],
+        [
+          15.760546,
+          78.037328
+        ],
+        [
+          15.760489,
+          78.037414
+        ],
+        [
+          15.76018,
+          78.038181
+        ],
+        [
+          15.760105,
+          78.038206
+        ],
+        [
+          15.760006,
+          78.038162
+        ],
+        [
+          15.75991,
+          78.038027
+        ],
+        [
+          15.75985,
+          78.037915
+        ],
+        [
+          15.759797,
+          78.03786
+        ],
+        [
+          15.759506,
+          78.037783
+        ],
+        [
+          15.758885,
+          78.037621
+        ],
+        [
+          15.758615,
+          78.038546
+        ],
+        [
+          15.758534,
+          78.039159
+        ],
+        [
+          15.75852,
+          78.039269
+        ],
+        [
+          15.758478,
+          78.039823
+        ],
+        [
+          15.758449,
+          78.040098
+        ],
+        [
+          15.758439,
+          78.040196
+        ],
+        [
+          15.758435,
+          78.040237
+        ],
+        [
+          15.758188118847313,
+          78.0402076224613
+        ]
+      ],
+      "payment_method": "UPI",
+      "payment_status": "REFUNDED",
+      "delivery_otp": "4750",
+      "order_status": "CANCELLED",
+      "times": {
+        "PLACED": "2026-12-16T09:59:49.924Z",
+        "CANCELLED": "2026-12-16T09:59:57.781Z"
+      },
+      "created_at": "2026-12-16T09:59:49.924Z",
+      "rider": null
+    },
+    {
+      "order_id": 1797399460288,
+      "user_id": 2,
+      "customer_name": "FoodFlow Demo Customer",
+      "restaurant_id": 1,
+      "restaurant_name": "Spice Route Andhra Kitchen",
+      "restaurant_location": {
+        "lat": 15.836206,
+        "lng": 78.028451
+      },
+      "items": [
+        {
+          "item_id": 1,
+          "item_name": "Andhra Chicken Dum Biryani",
+          "price": 260,
+          "is_veg": "N",
+          "quantity": 1
+        }
+      ],
+      "bill": {
+        "item_total": 260,
+        "discount": 0,
+        "coupon_code": "",
+        "coupon_error": "",
+        "packaging": 5,
+        "delivery_fee": 110,
+        "delivery_waived": 0,
+        "platform_fee": 10,
+        "handling_fee": 7,
+        "small_order_fee": 0,
+        "gst_food": 13.25,
+        "gst_service": 22.86,
+        "tip": 0,
+        "round_off": -0.11,
+        "total": 428,
+        "distance_km": 11.4,
+        "settlement": {
+          "commission": 52,
+          "commission_gst": 9.36,
+          "restaurant_payout": 203.64,
+          "rider_earning": 104.8
+        }
+      },
+      "address": "Kurnool, Andhra Pradesh",
+      "location": {
+        "lat": 15.758188118847313,
+        "lng": 78.0402076224613
+      },
+      "route_drop": [
+        [
+          15.836206,
+          78.028451
+        ],
+        [
+          15.836346,
+          78.02848
+        ],
+        [
+          15.836343,
+          78.028495
+        ],
+        [
+          15.83631,
+          78.028735
+        ],
+        [
+          15.83628,
+          78.028993
+        ],
+        [
+          15.835942,
+          78.028964
+        ],
+        [
+          15.835902,
+          78.02924
+        ],
+        [
+          15.835182,
+          78.029168
+        ],
+        [
+          15.834539,
+          78.029133
+        ],
+        [
+          15.834402,
+          78.03055
+        ],
+        [
+          15.834301,
+          78.031285
+        ],
+        [
+          15.83428,
+          78.031347
+        ],
+        [
+          15.834199,
+          78.03134
+        ],
+        [
+          15.832911,
+          78.031137
+        ],
+        [
+          15.832413,
+          78.03107
+        ],
+        [
+          15.83179,
+          78.030981
+        ],
+        [
+          15.830507,
+          78.030801
+        ],
+        [
+          15.830114,
+          78.030678
+        ],
+        [
+          15.829089,
+          78.030294
+        ],
+        [
+          15.828785,
+          78.030176
+        ],
+        [
+          15.828286,
+          78.029981
+        ],
+        [
+          15.828243,
+          78.029963
+        ],
+        [
+          15.828074,
+          78.02991
+        ],
+        [
+          15.827882,
+          78.029851
+        ],
+        [
+          15.827471,
+          78.029835
+        ],
+        [
+          15.826547,
+          78.029897
+        ],
+        [
+          15.825824,
+          78.029962
+        ],
+        [
+          15.825592,
+          78.030009
+        ],
+        [
+          15.825577,
+          78.030172
+        ],
+        [
+          15.825568,
+          78.030371
+        ],
+        [
+          15.825527,
+          78.030651
+        ],
+        [
+          15.825406,
+          78.030926
+        ],
+        [
+          15.825317,
+          78.031106
+        ],
+        [
+          15.82513,
+          78.031428
+        ],
+        [
+          15.825076,
+          78.031521
+        ],
+        [
+          15.82487,
+          78.031875
+        ],
+        [
+          15.824684,
+          78.032364
+        ],
+        [
+          15.824629,
+          78.032574
+        ],
+        [
+          15.824631,
+          78.03282
+        ],
+        [
+          15.824906,
+          78.033368
+        ],
+        [
+          15.825107,
+          78.033703
+        ],
+        [
+          15.825393,
+          78.033939
+        ],
+        [
+          15.825913,
+          78.034216
+        ],
+        [
+          15.826721,
+          78.034451
+        ],
+        [
+          15.826737,
+          78.03443
+        ],
+        [
+          15.826759,
+          78.034416
+        ],
+        [
+          15.826784,
+          78.03441
+        ],
+        [
+          15.82681,
+          78.034412
+        ],
+        [
+          15.826833,
+          78.034423
+        ],
+        [
+          15.826853,
+          78.034442
+        ],
+        [
+          15.826866,
+          78.034466
+        ],
+        [
+          15.826869,
+          78.034485
+        ],
+        [
+          15.82687,
+          78.034494
+        ],
+        [
+          15.826866,
+          78.034522
+        ],
+        [
+          15.827086,
+          78.035028
+        ],
+        [
+          15.827294,
+          78.035475
+        ],
+        [
+          15.827556,
+          78.036039
+        ],
+        [
+          15.827918,
+          78.036736
+        ],
+        [
+          15.827956,
+          78.036808
+        ],
+        [
+          15.828571,
+          78.038015
+        ],
+        [
+          15.82862,
+          78.038158
+        ],
+        [
+          15.828694,
+          78.038316
+        ],
+        [
+          15.828713,
+          78.038324
+        ],
+        [
+          15.828728,
+          78.038339
+        ],
+        [
+          15.828739,
+          78.038357
+        ],
+        [
+          15.828743,
+          78.038378
+        ],
+        [
+          15.82874,
+          78.038399
+        ],
+        [
+          15.828732,
+          78.038419
+        ],
+        [
+          15.828717,
+          78.038434
+        ],
+        [
+          15.828699,
+          78.038444
+        ],
+        [
+          15.828679,
+          78.038447
+        ],
+        [
+          15.828659,
+          78.038444
+        ],
+        [
+          15.82864,
+          78.038434
+        ],
+        [
+          15.828574,
+          78.038461
+        ],
+        [
+          15.828328,
+          78.038561
+        ],
+        [
+          15.827655,
+          78.038821
+        ],
+        [
+          15.827016,
+          78.039068
+        ],
+        [
+          15.825185,
+          78.039781
+        ],
+        [
+          15.82484,
+          78.039892
+        ],
+        [
+          15.824617,
+          78.039925
+        ],
+        [
+          15.824523,
+          78.039939
+        ],
+        [
+          15.824002,
+          78.039993
+        ],
+        [
+          15.823082,
+          78.04021
+        ],
+        [
+          15.822559,
+          78.040326
+        ],
+        [
+          15.822412,
+          78.040357
+        ],
+        [
+          15.822212,
+          78.040401
+        ],
+        [
+          15.822066,
+          78.040412
+        ],
+        [
+          15.821378,
+          78.040399
+        ],
+        [
+          15.820745,
+          78.040399
+        ],
+        [
+          15.820363,
+          78.0404
+        ],
+        [
+          15.819762,
+          78.040378
+        ],
+        [
+          15.819265,
+          78.040366
+        ],
+        [
+          15.819025,
+          78.040359
+        ],
+        [
+          15.818412,
+          78.040356
+        ],
+        [
+          15.818169,
+          78.040373
+        ],
+        [
+          15.818119,
+          78.04041
+        ],
+        [
+          15.818064,
+          78.040437
+        ],
+        [
+          15.818013,
+          78.04045
+        ],
+        [
+          15.817902,
+          78.040454
+        ],
+        [
+          15.817812,
+          78.040422
+        ],
+        [
+          15.817779,
+          78.04041
+        ],
+        [
+          15.81766,
+          78.040428
+        ],
+        [
+          15.817377,
+          78.040492
+        ],
+        [
+          15.817045,
+          78.040607
+        ],
+        [
+          15.816388,
+          78.040837
+        ],
+        [
+          15.816314,
+          78.040861
+        ],
+        [
+          15.815942,
+          78.040954
+        ],
+        [
+          15.815705,
+          78.040987
+        ],
+        [
+          15.815475,
+          78.040994
+        ],
+        [
+          15.81529,
+          78.041
+        ],
+        [
+          15.814957,
+          78.040932
+        ],
+        [
+          15.81473,
+          78.040874
+        ],
+        [
+          15.814666,
+          78.040858
+        ],
+        [
+          15.81461,
+          78.040844
+        ],
+        [
+          15.814167,
+          78.040718
+        ],
+        [
+          15.813782,
+          78.04065
+        ],
+        [
+          15.813254,
+          78.040587
+        ],
+        [
+          15.812914,
+          78.040544
+        ],
+        [
+          15.812707,
+          78.040527
+        ],
+        [
+          15.812428,
+          78.0405
+        ],
+        [
+          15.81239,
+          78.040539
+        ],
+        [
+          15.812335,
+          78.040548
+        ],
+        [
+          15.81227,
+          78.04055
+        ],
+        [
+          15.812155,
+          78.040512
+        ],
+        [
+          15.812098,
+          78.040434
+        ],
+        [
+          15.812065,
+          78.040354
+        ],
+        [
+          15.812003,
+          78.040281
+        ],
+        [
+          15.811969,
+          78.040246
+        ],
+        [
+          15.811804,
+          78.040144
+        ],
+        [
+          15.811458,
+          78.040018
+        ],
+        [
+          15.810792,
+          78.03982
+        ],
+        [
+          15.810586,
+          78.039761
+        ],
+        [
+          15.810368,
+          78.039721
+        ],
+        [
+          15.810175,
+          78.039723
+        ],
+        [
+          15.809871,
+          78.039742
+        ],
+        [
+          15.809529,
+          78.039768
+        ],
+        [
+          15.809098,
+          78.039839
+        ],
+        [
+          15.808676,
+          78.039909
+        ],
+        [
+          15.808634,
+          78.039954
+        ],
+        [
+          15.808033,
+          78.040029
+        ],
+        [
+          15.807255,
+          78.04001
+        ],
+        [
+          15.806562,
+          78.039896
+        ],
+        [
+          15.8053,
+          78.039693
+        ],
+        [
+          15.805194,
+          78.039963
+        ],
+        [
+          15.805102,
+          78.040193
+        ],
+        [
+          15.804635,
+          78.03996
+        ],
+        [
+          15.804205,
+          78.039746
+        ],
+        [
+          15.803629,
+          78.039458
+        ],
+        [
+          15.802791,
+          78.03899
+        ],
+        [
+          15.802774,
+          78.039008
+        ],
+        [
+          15.802753,
+          78.039018
+        ],
+        [
+          15.802729,
+          78.039021
+        ],
+        [
+          15.802706,
+          78.039015
+        ],
+        [
+          15.802687,
+          78.039002
+        ],
+        [
+          15.802672,
+          78.038982
+        ],
+        [
+          15.802665,
+          78.038959
+        ],
+        [
+          15.802665,
+          78.038934
+        ],
+        [
+          15.800307,
+          78.037748
+        ],
+        [
+          15.799797,
+          78.037477
+        ],
+        [
+          15.799369,
+          78.03722
+        ],
+        [
+          15.799222,
+          78.037224
+        ],
+        [
+          15.798624,
+          78.03719
+        ],
+        [
+          15.79787,
+          78.03722
+        ],
+        [
+          15.796845,
+          78.037294
+        ],
+        [
+          15.796558,
+          78.037312
+        ],
+        [
+          15.79638,
+          78.037323
+        ],
+        [
+          15.796262,
+          78.037311
+        ],
+        [
+          15.795854,
+          78.037269
+        ],
+        [
+          15.795477,
+          78.037234
+        ],
+        [
+          15.794984,
+          78.037188
+        ],
+        [
+          15.79459,
+          78.037141
+        ],
+        [
+          15.794383,
+          78.037104
+        ],
+        [
+          15.793949,
+          78.037032
+        ],
+        [
+          15.79302,
+          78.036889
+        ],
+        [
+          15.792611,
+          78.036851
+        ],
+        [
+          15.792156,
+          78.036782
+        ],
+        [
+          15.791755,
+          78.036715
+        ],
+        [
+          15.791499,
+          78.036672
+        ],
+        [
+          15.791143,
+          78.036612
+        ],
+        [
+          15.789735,
+          78.036377
+        ],
+        [
+          15.788235,
+          78.036178
+        ],
+        [
+          15.787577,
+          78.036134
+        ],
+        [
+          15.786433,
+          78.036306
+        ],
+        [
+          15.786273,
+          78.036355
+        ],
+        [
+          15.786226,
+          78.036414
+        ],
+        [
+          15.786151,
+          78.036567
+        ],
+        [
+          15.785853,
+          78.037387
+        ],
+        [
+          15.785788,
+          78.037512
+        ],
+        [
+          15.785735,
+          78.037524
+        ],
+        [
+          15.785569,
+          78.037486
+        ],
+        [
+          15.78395,
+          78.036798
+        ],
+        [
+          15.783716,
+          78.036787
+        ],
+        [
+          15.782567,
+          78.036972
+        ],
+        [
+          15.782131,
+          78.037026
+        ],
+        [
+          15.781599,
+          78.036994
+        ],
+        [
+          15.779751,
+          78.036857
+        ],
+        [
+          15.778785,
+          78.036723
+        ],
+        [
+          15.7782,
+          78.036641
+        ],
+        [
+          15.777041,
+          78.036547
+        ],
+        [
+          15.776901,
+          78.036517
+        ],
+        [
+          15.776114,
+          78.036347
+        ],
+        [
+          15.775207,
+          78.036082
+        ],
+        [
+          15.774634,
+          78.035905
+        ],
+        [
+          15.773964,
+          78.035693
+        ],
+        [
+          15.773783,
+          78.035669
+        ],
+        [
+          15.773662,
+          78.035901
+        ],
+        [
+          15.773254,
+          78.036647
+        ],
+        [
+          15.773315,
+          78.037459
+        ],
+        [
+          15.77333,
+          78.037646
+        ],
+        [
+          15.773335,
+          78.037714
+        ],
+        [
+          15.773355,
+          78.0381
+        ],
+        [
+          15.773355,
+          78.038283
+        ],
+        [
+          15.773355,
+          78.038422
+        ],
+        [
+          15.773268,
+          78.038696
+        ],
+        [
+          15.773231,
+          78.038808
+        ],
+        [
+          15.772984,
+          78.039023
+        ],
+        [
+          15.772736,
+          78.039323
+        ],
+        [
+          15.772488,
+          78.039645
+        ],
+        [
+          15.772302,
+          78.039967
+        ],
+        [
+          15.7719,
+          78.039807
+        ],
+        [
+          15.771913,
+          78.040199
+        ],
+        [
+          15.7719,
+          78.040359
+        ],
+        [
+          15.771818,
+          78.040557
+        ],
+        [
+          15.771441,
+          78.041201
+        ],
+        [
+          15.771299,
+          78.041448
+        ],
+        [
+          15.771125,
+          78.041749
+        ],
+        [
+          15.771055,
+          78.0419
+        ],
+        [
+          15.771012,
+          78.041991
+        ],
+        [
+          15.770812,
+          78.042657
+        ],
+        [
+          15.770781,
+          78.042758
+        ],
+        [
+          15.770516,
+          78.043622
+        ],
+        [
+          15.770444,
+          78.043874
+        ],
+        [
+          15.770374,
+          78.044122
+        ],
+        [
+          15.770307,
+          78.044492
+        ],
+        [
+          15.770291,
+          78.044583
+        ],
+        [
+          15.770275,
+          78.044784
+        ],
+        [
+          15.770293,
+          78.044918
+        ],
+        [
+          15.770303,
+          78.044995
+        ],
+        [
+          15.770353,
+          78.045305
+        ],
+        [
+          15.770389,
+          78.045526
+        ],
+        [
+          15.770335,
+          78.045664
+        ],
+        [
+          15.770124,
+          78.045891
+        ],
+        [
+          15.769875,
+          78.046195
+        ],
+        [
+          15.769786,
+          78.046382
+        ],
+        [
+          15.769738,
+          78.046524
+        ],
+        [
+          15.768457,
+          78.04646
+        ],
+        [
+          15.767865,
+          78.046417
+        ],
+        [
+          15.76719,
+          78.046396
+        ],
+        [
+          15.765763,
+          78.046324
+        ],
+        [
+          15.765763,
+          78.046896
+        ],
+        [
+          15.76577,
+          78.047019
+        ],
+        [
+          15.76581,
+          78.047689
+        ],
+        [
+          15.765858,
+          78.048481
+        ],
+        [
+          15.765863,
+          78.049201
+        ],
+        [
+          15.765865,
+          78.049583
+        ],
+        [
+          15.765682,
+          78.049528
+        ],
+        [
+          15.765544,
+          78.04954
+        ],
+        [
+          15.764471,
+          78.049278
+        ],
+        [
+          15.763609,
+          78.049001
+        ],
+        [
+          15.763443,
+          78.048918
+        ],
+        [
+          15.763248,
+          78.048803
+        ],
+        [
+          15.763169,
+          78.048731
+        ],
+        [
+          15.762964,
+          78.048543
+        ],
+        [
+          15.762819,
+          78.048342
+        ],
+        [
+          15.762695,
+          78.048138
+        ],
+        [
+          15.762584,
+          78.047875
+        ],
+        [
+          15.762481,
+          78.047609
+        ],
+        [
+          15.762445,
+          78.047462
+        ],
+        [
+          15.762447,
+          78.047389
+        ],
+        [
+          15.762473,
+          78.047336
+        ],
+        [
+          15.762517,
+          78.047274
+        ],
+        [
+          15.76269,
+          78.047153
+        ],
+        [
+          15.762762,
+          78.047124
+        ],
+        [
+          15.763002,
+          78.046858
+        ],
+        [
+          15.763054,
+          78.046799
+        ],
+        [
+          15.763088,
+          78.046759
+        ],
+        [
+          15.763124,
+          78.046705
+        ],
+        [
+          15.763137,
+          78.046606
+        ],
+        [
+          15.76308,
+          78.046496
+        ],
+        [
+          15.762888,
+          78.046163
+        ],
+        [
+          15.762647,
+          78.045863
+        ],
+        [
+          15.762588,
+          78.045718
+        ],
+        [
+          15.762578,
+          78.045544
+        ],
+        [
+          15.762586,
+          78.045437
+        ],
+        [
+          15.762607,
+          78.04527
+        ],
+        [
+          15.762614,
+          78.045066
+        ],
+        [
+          15.762593,
+          78.044803
+        ],
+        [
+          15.762547,
+          78.044195
+        ],
+        [
+          15.762511,
+          78.043827
+        ],
+        [
+          15.762485,
+          78.043358
+        ],
+        [
+          15.762469,
+          78.043068
+        ],
+        [
+          15.762448,
+          78.042749
+        ],
+        [
+          15.762399,
+          78.04239
+        ],
+        [
+          15.762373,
+          78.042115
+        ],
+        [
+          15.762333,
+          78.041679
+        ],
+        [
+          15.762294,
+          78.041306
+        ],
+        [
+          15.762247,
+          78.040767
+        ],
+        [
+          15.762234,
+          78.040472
+        ],
+        [
+          15.762236,
+          78.040252
+        ],
+        [
+          15.76211,
+          78.040091
+        ],
+        [
+          15.762056,
+          78.04004
+        ],
+        [
+          15.761976,
+          78.039844
+        ],
+        [
+          15.761799,
+          78.03944
+        ],
+        [
+          15.761676,
+          78.039259
+        ],
+        [
+          15.76157,
+          78.039131
+        ],
+        [
+          15.761637,
+          78.03895
+        ],
+        [
+          15.761764,
+          78.038605
+        ],
+        [
+          15.761843,
+          78.038385
+        ],
+        [
+          15.761893,
+          78.038246
+        ],
+        [
+          15.761984,
+          78.038021
+        ],
+        [
+          15.76201,
+          78.037897
+        ],
+        [
+          15.761963,
+          78.037802
+        ],
+        [
+          15.761821,
+          78.037735
+        ],
+        [
+          15.761699,
+          78.037681
+        ],
+        [
+          15.761165,
+          78.037442
+        ],
+        [
+          15.760918,
+          78.037332
+        ],
+        [
+          15.760706,
+          78.037279
+        ],
+        [
+          15.760605,
+          78.03729
+        ],
+        [
+          15.760546,
+          78.037328
+        ],
+        [
+          15.760489,
+          78.037414
+        ],
+        [
+          15.76018,
+          78.038181
+        ],
+        [
+          15.760105,
+          78.038206
+        ],
+        [
+          15.760006,
+          78.038162
+        ],
+        [
+          15.75991,
+          78.038027
+        ],
+        [
+          15.75985,
+          78.037915
+        ],
+        [
+          15.759797,
+          78.03786
+        ],
+        [
+          15.759506,
+          78.037783
+        ],
+        [
+          15.758885,
+          78.037621
+        ],
+        [
+          15.758615,
+          78.038546
+        ],
+        [
+          15.758534,
+          78.039159
+        ],
+        [
+          15.75852,
+          78.039269
+        ],
+        [
+          15.758478,
+          78.039823
+        ],
+        [
+          15.758449,
+          78.040098
+        ],
+        [
+          15.758439,
+          78.040196
+        ],
+        [
+          15.758435,
+          78.040237
+        ],
+        [
+          15.758188118847313,
+          78.0402076224613
+        ]
+      ],
+      "payment_method": "COD",
+      "payment_status": "PAID",
+      "delivery_otp": "8000",
+      "order_status": "DELIVERED",
+      "times": {
+        "PLACED": "2026-12-16T05:37:40.288Z",
+        "PREPARING": "2026-12-16T05:40:29.652Z",
+        "READY": "2026-12-16T05:41:05.832Z",
+        "PICKED_UP": "2026-12-16T05:42:48.872Z",
+        "DELIVERED": "2026-12-16T05:43:59.049Z"
+      },
+      "created_at": "2026-12-16T05:37:40.288Z",
+      "rider": {
+        "user_id": 2001,
+        "name": "FoodFlow Delivery Partner",
+        "phone": "",
+        "assigned_at": "2026-12-16T05:42:14.254Z",
+        "route_pickup": [
+          [
+            15.829206000000001,
+            78.022451
+          ],
+          [
+            15.829179,
+            78.022441
+          ],
+          [
+            15.829187,
+            78.022416
+          ],
+          [
+            15.829402,
+            78.022461
+          ],
+          [
+            15.829596,
+            78.022501
+          ],
+          [
+            15.829809,
+            78.022545
+          ],
+          [
+            15.83,
+            78.022585
+          ],
+          [
+            15.830201,
+            78.022627
+          ],
+          [
+            15.83042,
+            78.022672
+          ],
+          [
+            15.830616,
+            78.022713
+          ],
+          [
+            15.830874,
+            78.022764
+          ],
+          [
+            15.830796,
+            78.023541
+          ],
+          [
+            15.830777,
+            78.023725
+          ],
+          [
+            15.830753,
+            78.023946
+          ],
+          [
+            15.830738,
+            78.024145
+          ],
+          [
+            15.830727,
+            78.024284
+          ],
+          [
+            15.830644,
+            78.025176
+          ],
+          [
+            15.830869,
+            78.025199
+          ],
+          [
+            15.830932,
+            78.024363
+          ],
+          [
+            15.83154,
+            78.024424
+          ],
+          [
+            15.831547,
+            78.02438
+          ],
+          [
+            15.832318,
+            78.024434
+          ],
+          [
+            15.832336,
+            78.024243
+          ],
+          [
+            15.832412,
+            78.024253
+          ],
+          [
+            15.833281,
+            78.024368
+          ],
+          [
+            15.833442,
+            78.02439
+          ],
+          [
+            15.833769,
+            78.024433
+          ],
+          [
+            15.83443,
+            78.024519
+          ],
+          [
+            15.834906,
+            78.024577
+          ],
+          [
+            15.834959,
+            78.024584
+          ],
+          [
+            15.834812,
+            78.026102
+          ],
+          [
+            15.834748,
+            78.026804
+          ],
+          [
+            15.834539,
+            78.029133
+          ],
+          [
+            15.835182,
+            78.029168
+          ],
+          [
+            15.835902,
+            78.02924
+          ],
+          [
+            15.835942,
+            78.028964
+          ],
+          [
+            15.83628,
+            78.028993
+          ],
+          [
+            15.83631,
+            78.028735
+          ],
+          [
+            15.836343,
+            78.028495
+          ],
+          [
+            15.836346,
+            78.02848
+          ],
+          [
+            15.836206,
+            78.028451
+          ]
+        ]
+      },
+      "prep_minutes": 20,
+      "route_pickup": [
+        [
+          15.829206000000001,
+          78.022451
+        ],
+        [
+          15.829179,
+          78.022441
+        ],
+        [
+          15.829187,
+          78.022416
+        ],
+        [
+          15.829402,
+          78.022461
+        ],
+        [
+          15.829596,
+          78.022501
+        ],
+        [
+          15.829809,
+          78.022545
+        ],
+        [
+          15.83,
+          78.022585
+        ],
+        [
+          15.830201,
+          78.022627
+        ],
+        [
+          15.83042,
+          78.022672
+        ],
+        [
+          15.830616,
+          78.022713
+        ],
+        [
+          15.830874,
+          78.022764
+        ],
+        [
+          15.830796,
+          78.023541
+        ],
+        [
+          15.830777,
+          78.023725
+        ],
+        [
+          15.830753,
+          78.023946
+        ],
+        [
+          15.830738,
+          78.024145
+        ],
+        [
+          15.830727,
+          78.024284
+        ],
+        [
+          15.830644,
+          78.025176
+        ],
+        [
+          15.830869,
+          78.025199
+        ],
+        [
+          15.830932,
+          78.024363
+        ],
+        [
+          15.83154,
+          78.024424
+        ],
+        [
+          15.831547,
+          78.02438
+        ],
+        [
+          15.832318,
+          78.024434
+        ],
+        [
+          15.832336,
+          78.024243
+        ],
+        [
+          15.832412,
+          78.024253
+        ],
+        [
+          15.833281,
+          78.024368
+        ],
+        [
+          15.833442,
+          78.02439
+        ],
+        [
+          15.833769,
+          78.024433
+        ],
+        [
+          15.83443,
+          78.024519
+        ],
+        [
+          15.834906,
+          78.024577
+        ],
+        [
+          15.834959,
+          78.024584
+        ],
+        [
+          15.834812,
+          78.026102
+        ],
+        [
+          15.834748,
+          78.026804
+        ],
+        [
+          15.834539,
+          78.029133
+        ],
+        [
+          15.835182,
+          78.029168
+        ],
+        [
+          15.835902,
+          78.02924
+        ],
+        [
+          15.835942,
+          78.028964
+        ],
+        [
+          15.83628,
+          78.028993
+        ],
+        [
+          15.83631,
+          78.028735
+        ],
+        [
+          15.836343,
+          78.028495
+        ],
+        [
+          15.836346,
+          78.02848
+        ],
+        [
+          15.836206,
+          78.028451
+        ]
+      ],
+      "stars": 5
+    }
+  ],
+  "payments": [],
+  "seed_version": 2
+}
